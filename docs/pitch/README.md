@@ -1,21 +1,20 @@
-# Profily investor decks
+# Profily investor pitch
 
-Tracking: https://github.com/imxade/profily/issues/32
+Tracking: https://github.com/midknight-org/profily/issues/32
 
-- master.tex: 15 main slides + 1 appendix
-- investor.tex: 13-slide concise deck (one business model slide)
-- slides/: shared native LaTeX layouts and content
-- theme/: Lato, 960×540 bp, dark plum, ivory, gold and green from Solly source; rounded panels
-- research/: sources, market and problem inventory
-- decisions/: governing brief
-- scripts/: build and PDF checks
+The 16-page master (15 core slides and one market appendix) is the sole maintained pitch.
 
-Build in this directory with `bash scripts/build.sh` (XeLaTeX, Lato, TikZ, geometry, hyperref, Python/PyMuPDF). The build script derives page counts from the slide lists; no fixed slide limit. PDFs in `pdfs/` are checked-in snapshots; local build outputs go to `build/`. The manual GitHub Action uploads both PDFs when runner quota is available. Existing repository scope remains unchanged.
+- [Master PDF](pdfs/profily-master.pdf)
+- [LaTeX entry point](master.tex), with editable slide files in `slides/`
+- [Markdown transcript](markdown/master.md) and [workflow diagram](markdown/master-workflow.png)
+- [Overleaf source ZIP](overleaf/profily-overleaf.zip) and [import instructions](OVERLEAF.md)
+- `theme/`: Lato, 960×540 bp, Solly-derived palette and rounded panels
+- `research/` and `decisions/`: source evidence, problem inventory and decisions
 
-Investor narrative draft: no approved raise, price, runway, paid user counts, pilot outcomes or team roster supplied. The global market benchmark is adjacent direct recruitment agency revenue, not a measured addressable market. Hypothetical revenue scenarios and funding inputs are kept in internal research and issues, not investor slides. Validate cost, price, reachable market and commercial evidence before setting a fundraise.
+Build in this directory with `bash scripts/build.sh` (XeLaTeX, TikZ, geometry, hyperref, Python/PyMuPDF; Lato fonts are bundled). The script renders the master, validates geometry/text, exports Markdown and the exact workflow image, builds an Overleaf ZIP and compiles it from a clean extraction to verify that all rendered pages match. The manual **Profily pitch PDF** workflow uploads the master presentation and unwrapped Overleaf project separately.
 
-The local build also exports Markdown transcripts and the exact rendered workflow diagram from each freshly compiled LaTeX PDF. See [master](markdown/master.md) and [investor](markdown/investor.md). After reviewing the output, copy the corresponding files from `build/` into `pdfs/` and `markdown/`; no GitHub Actions run is required.
+After reviewing output, update `pdfs/profily-master.pdf`, `markdown/master.md`, `markdown/master-workflow.png` and `overleaf/profily-overleaf.zip` from the corresponding files in `build/`. No hosted Actions run is required for local compilation.
 
-## Overleaf collaboration
+This presentation describes the structured-hiring investment vision, not currently deployed features. The separate accepted outreach-first public release remains unchanged. No approved raise, price, runway, paying user count or pilot outcome has been supplied. The global benchmark refers to adjacent direct-recruitment agency spending, not Profily's measured addressable market. Validate cost, price, reachable market and commercial evidence before setting a fundraise.
 
-Download [profily-overleaf.zip](overleaf/profily-overleaf.zip) (or the `profily-overleaf` artifact from a `Profily pitch PDFs` GitHub Actions run), then upload that ZIP directly as a new Overleaf project. Set the compiler to XeLaTeX and select either root document (`investor.tex` or `master.tex`). See [OVERLEAF.md](OVERLEAF.md). The source-only package includes the shared slides, theme and bundled Lato fonts (with OFL license), without internal research or build artifacts. Regenerate it with `python3 scripts/package_overleaf.py` after changes; `bash scripts/build.sh` and the `Profily pitch PDFs` workflow also package, compile-verify, and upload the Overleaf source as a standalone `profily-overleaf` artifact (`profily-overleaf.zip` at archive root, separate from `profily-pitch-pdfs`).
+The earlier concise deck is superseded; its history remains available in Git.

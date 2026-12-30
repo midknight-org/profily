@@ -1,12 +1,12 @@
 # Collaborate on the Profily pitch in Overleaf
 
-1. Download `overleaf/profily-overleaf.zip` from this repository (or the `profily-overleaf` artifact from the `Profily pitch PDFs` GitHub Actions run, which downloads as `profily-overleaf.zip`).
-2. In Overleaf choose **New Project → Upload Project**, then select `profily-overleaf.zip` as-is (do not upload `profily-pitch-pdfs.zip`).
-3. In **Settings → Compiler** select **XeLaTeX**. Set **Main document** to `investor.tex` (concise deck) or `master.tex` (complete deck). Both live at the project root.
-4. Click Recompile; invite collaborators through Overleaf's Share menu.
+1. Download the [source ZIP](https://github.com/midknight-org/profily/raw/refs/heads/main/docs/pitch/overleaf/profily-overleaf.zip), or the `profily-overleaf` artifact from the **Profily pitch PDF** workflow. The archive contains the project at its root. Do not upload the separate PDF artifact.
+2. In Overleaf choose **New Project → Upload Project**, then select `profily-overleaf.zip` as-is.
+3. In **Settings → Compiler**, select **XeLaTeX** and set **Main document** to `master.tex`.
+4. Click Recompile, then invite collaborators through Overleaf's Share menu.
 
-Both entry points reuse the same `slides/*.tex` and `theme/theme.tex`. Edit a shared slide once and the change appears in both decks wherever included. The bundled Lato fonts include their OFL license; no font installation or shell escape is needed. Overleaf handles compilation and PDF preview directly. Return changes to the repository by downloading the source and merging modified files into `docs/pitch/`.
+`master.tex` is the only entry point (16 pages). Edit individual `slides/*.tex` files for content and `theme/theme.tex` for styling. Bundled Lato fonts include their OFL license. No font installation or shell escape is needed.
 
-The ZIP includes only presentation source, its fonts and this guide. Research, private decisions, issue references, rendered PDFs and build files stay in the repository. Do not upload the entire repository ZIP.
- 
-Repository maintainers: regenerate the source ZIP using `python3 scripts/package_overleaf.py` after editing. Running `bash scripts/build.sh` (and the `Profily pitch PDFs` GitHub Actions workflow) also generates and compile-verifies `build/profily-overleaf.zip` cleanly from an extracted archive root.
+The ZIP includes only presentation source, fonts and this guide. Internal research, decisions, rendered PDFs and build files remain in the repository. Download the revised source from Overleaf and merge changed files into `docs/pitch/` to return edits to the repository.
+
+Maintainers: run `python3 scripts/package_overleaf.py` to regenerate the archive, or `bash scripts/build.sh` to compile, validate and export all master artifacts and compile-check the extracted source ZIP.

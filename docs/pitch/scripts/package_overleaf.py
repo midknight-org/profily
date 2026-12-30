@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Package and verify editable deck sources at the root of an Overleaf project."""
+"""Package and verify editable master-deck sources at the root of an Overleaf project."""
 import argparse
 import re
 from pathlib import Path
@@ -12,7 +12,7 @@ FONT_EXTS = (".ttf", ".otf")
 
 
 def collect_files(root: Path) -> list[Path]:
-    files = [root / "master.tex", root / "investor.tex", root / "OVERLEAF.md"]
+    files = [root / "master.tex", root / "OVERLEAF.md"]
     files += sorted((root / "slides").glob("*.tex"))
     files += sorted((root / "theme").glob("*.tex"))
     files += sorted((root / "theme" / "fonts").glob("*"))
@@ -22,7 +22,8 @@ def collect_files(root: Path) -> list[Path]:
 def verify_archive(archive_path: Path, root: Path) -> None:
     with ZipFile(archive_path, "r") as zf:
         entries = set(zf.namelist())
-    for tex_name in ("master.tex", "investor.tex", "theme/theme.tex"):
+    assert entries == {p.relative_to(root).as_posix() for p in collect_files(root)}, "Unexpected or missing archive entries"
+    for tex_name in ("master.tex", "theme/theme.tex"):
         assert tex_name in entries, f"Missing {tex_name} in {archive_path}"
         content = (root / tex_name).read_text(encoding="utf-8")
         for target in INPUT_RE.findall(content):

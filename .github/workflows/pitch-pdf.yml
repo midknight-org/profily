@@ -1,4 +1,4 @@
-name: Profily pitch PDFs
+name: Profily pitch PDF
 on:
   workflow_dispatch:
 permissions:
@@ -18,15 +18,14 @@ jobs:
         env:
           PYTHON: ${{ github.workspace }}/.venv-pitch/bin/python
         run: bash docs/pitch/scripts/build.sh
-      - name: Upload presentation PDFs
+      - name: Upload master presentation
         uses: actions/upload-artifact@v4
         with:
-          name: profily-pitch-pdfs
+          name: profily-pitch-master
           path: |
             docs/pitch/build/master.pdf
-            docs/pitch/build/investor.pdf
-            docs/pitch/build/*.md
-            docs/pitch/build/*-workflow.png
+            docs/pitch/build/master.md
+            docs/pitch/build/master-workflow.png
           if-no-files-found: error
 
       - name: Upload Overleaf archive
