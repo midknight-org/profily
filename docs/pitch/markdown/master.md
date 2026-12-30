@@ -6,7 +6,7 @@ Generated from the compiled LaTeX source. The PDF remains the visual presentatio
 
 PROFILY / PRE-SEED
 
-Hands-free applications. Direct hiring.
+AI applies for you. Direct hiring.
 
 A hiring network built around what people can do.
 
@@ -56,7 +56,7 @@ Hires
 
 ## 3. When every resume looks suitable
 
-AI makes applications easier to produce and genuine candidate fit harder to judge.
+As AI agents apply on behalf of candidates, genuine candidate fit becomes harder to judge
 
 APPLICATIONS PER RECRUITER 5.1×
 
@@ -66,29 +66,29 @@ The 2022 workload per recruiter
 
 Reported in 2026
 
-AI makes applying easy
+AI applies on candidates’ behalf
 
-General-purpose browser agents tailor resumes and submit applications at scale.
+Browser agents can tailor resumes to job descriptions and submit applications at scale.
 
-Apparent fit becomes common
+Tailored resumes look alike
 
-Even truthful tailored resumes can converge on the same keywords, masking differences in fit.
+Even truthful resumes can match the same keywords, masking differences in skills and fit.
 
-Screening becomes an arms race
+Finding qualified people gets harder
 
-More automated screening can still miss qualified people. Employers need better signals.
+Recruiters may miss genuinely suitable candidates when screening relies on keyword fit.
 
 *Source: Greenhouse, The Hire Standard, April 2026. Applications per recruiter increased over 411% since 2022. Growth is not attributable to AI alone.*
 
 ## 4. One profile powers both sides
 
-AI organizes candidate context into searchable facts that both workflows can use.
+AI organizes candidate information into searchable facts for job applications and direct hiring
 
-Candidate context
+Candidate details
 
-Enter professional context once
+Enter professional details once
 
-Profile agent
+AI profile assistant
 
 Organizes facts and asks for missing details
 
@@ -104,9 +104,9 @@ Preferences and availability
 
 Credibility signals
 
-Application agent
+AI applies for you
 
-Discover jobs, match eligible profiles, apply
+Find eligible jobs and apply on your behalf
 
 Recruiter search
 
@@ -118,13 +118,13 @@ One profile replaces repeated forms and resume parsing for matching.
 
 ![Shared matching workflow rendered from LaTeX](master-workflow.png)
 
-## 5. Profily is designed for the AI hiring transition
+## 5. From automated applications to direct hiring
 
-As AI applications multiply, employers may shift to direct candidate discovery.
+As AI applies for more candidates, employers may seek a better way to find suitable people
 
 CANDIDATE OPPORTUNITY
 
-Automate applications
+AI applies for candidates
 
 Save candidates time and build reusable profiles, even before employers join.
 
@@ -190,15 +190,15 @@ PRICING BENCHMARK $499/mo
 
 Wellfound Recruit Pro / seat
 
-27k teams × $499 × 12 = $162M/year (illustrative)
+27k teams × $499 × 12 ≈$162M/year (illustrative)
 
 Illustrative spend at one incumbent-priced seat per team for a full year. Not actual spend, Profily TAM or revenue.
 
 *Sources: Wellfound homepage and Recruit Pro pricing (Dec 2026); India PIB (Oct 2026 snapshot); Eurostat (2023 ICT hiring).*
 
-## 8. Your job search runs in the background
+## 8. AI applies for jobs on your behalf
 
-The agent continuously discovers jobs and checks eligibility and preferences before applying.
+Profily finds openings, checks eligibility and preferences, then applies automatically
 
 1
 
@@ -228,7 +228,7 @@ Log submissions and replies
 
 Notify
 
-Surface interviews and next steps
+Show interviews and next steps
 
 Focus on interviews, not applications.
 
@@ -310,33 +310,33 @@ Cross-recruiter signals can inform credibility after review.
 
 *Planned verification capability and recruiter feedback model.*
 
-## 12. Competition spans both sides of hiring
+## 12. Profily connects both sides of hiring
 
-The proposed differentiator: shared candidate data for applications and direct hiring.
+One shared profile lets AI apply for candidates and employers hire directly.
 
-EXISTING ALTERNATIVE CURRENT PRODUCT FOCUS
+EXISTING ALTERNATIVE PRIMARY PRODUCT FOCUS
 
-Tsenta / Simplify Tailored resumes and application automation
+Tsenta / Simplify Help candidates automate job applications
 
-LinkedIn / Wellfound AI sourcing, advanced filters and employer outreach
+LinkedIn / Wellfound Help recruiters find and contact candidates
 
-Fika Jobs Reusable video profiles and AI interviews ($4M pre-seed)
+Traditional hiring tools Process and screen incoming applications
 
-Profily One shared, adaptive candidate profile
+Profily One shared, searchable candidate profile
 
-Automated external applications and direct structured hiring.
+AI applies on candidates’ behalf. Employers use the same profiles to find and invite suitable people.
 
-Indeed tested automatic application submission in 2026, then paused that mode after feedback.
+Goal: make traditional applications unnecessary through direct hiring.
 
-*Sources: Tsenta pricing; Simplify Copilot; LinkedIn Recruiter; Wellfound; Fika Jobs (TechCrunch, June 2026); Indeed (Aug 2026 update).*
+*Sources: Tsenta pricing; Simplify Copilot; LinkedIn Recruiter; Wellfound Recruit Pro. Primary focus, not exhaustive features.*
 
-## 13. Both sides strengthen the hiring network
+## 13. The advantage grows as both sides join
 
-Candidate automation and real founder vacancies create independent reasons to join.
+Hands-free applications and real vacancies bring both sides to the same network.
 
 More candidates
 
-Join for automatic applications
+AI applies on their behalf
 
 Better discovery
 
@@ -348,33 +348,15 @@ Join to hire directly More opportunities
 
 Invitations attract candidates
 
-Application-free hiring
+Better matching
 
-More direct matches over time
+Current profiles and repeat hiring
 
-*Proposed network effect.*
+Reusable profiles and hiring relationships are harder to replicate than application automation alone.
 
-## 14. The network matters more than the browser agent
+*Potential advantage depends on adoption and demonstrated matching quality.*
 
-Generic agents can automate forms. Profily aims to build reusable assets that improve hiring.
-
-Richer profiles
-
-Continuously updated professional facts and reusable fields improve matching.
-
-Shared matching
-
-Eligibility and preferences connect applications with employer searches.
-
-Hiring relationships
-
-Repeat employers and current candidate interest sustain discovery beyond a single job search.
-
-The advantage grows with useful, current profiles and repeat employer usage.
-
-*Potential advantages depend on adoption and demonstrated matching quality.*
-
-## 15. Two subscriptions, one free profile
+## 14. Two subscriptions, one free profile
 
 Free candidate registration builds the searchable network.
 
@@ -382,74 +364,46 @@ Free candidate profile Registration and candidate discovery
 
 Candidate subscription
 
-Monthly subscription for automatic applications.
-
-Optional early application offers.
+Monthly access to AI that finds eligible jobs and applies on your behalf.
 
 Employer subscription
 
 Monthly access to candidate filters, shortlists and invitations.
 
-Early design partner discounts.
-
 Recurring employer revenue can grow as applications become unnecessary.
 
-## 16. Acquire candidates and founders in parallel
+## 15. Reach candidates and hiring founders together
 
 Start with technical hiring in lean teams.
 
-Candidate acquisition
+Attract candidates
 
-Hands-free applications
+AI applies on their behalf
 
 Career communities, referrals and university partnerships.
 
-Founder acquisition
+Attract founders
 
 Active hiring opportunities
 
 Founder communities, direct outreach and early partner discounts.
 
-More relevant matches
+First three employer pilots
 
-Real vacancies attract candidates. Profiles attract employers.
+Measure candidate time saved, shortlist speed and employer renewals.
 
-## 17. Prove value before scaling
+## 16. Investment to launch, scale and sustain
 
-Start with three recruiter design-partner pilots in technical hiring.
+Pre-seed capital supports growth while making early customer pricing accessible.
 
-CANDIDATE PILOT EMPLOYER PILOT
+Cloud infrastructure Scale job applications, matching and email tracking.
 
-Time saved
+Product and team Build, operate and support the platform.
 
-Compare time spent per application with the manual baseline.
+Customer acquisition Reach candidates and hiring founders through partnerships.
 
-Time to shortlist
+Early customer pricing Fund introductory discounts while recurring revenue grows.
 
-Compare time to a relevant shortlist with existing recruitment tools.
-
-Eligible applications
-
-Measure interviews per submission, completion cost and repeat usage.
-
-Paying employer retention
-
-Measure shortlist quality, invitation responses, paid conversion and repeat hiring.
-
-Expand only when matching quality and recurring use justify it.
-
-*Planned pilot objectives, not achieved results.*
-
-## 18. Investment builds the application-free hiring network
-
-Pre-seed priorities connect spending to the capabilities and outcomes that matter.
-
-Cloud infrastructure Run matching, applications and email tracking.
-
-Hiring and salaries Build the product and support early customers.
-
-Promotions and partnerships Acquire candidates and active hiring teams.
-
-Early discounts and operations Support pilot adoption, security and operating resilience.
+Operating reserve Maintain service and cover unexpected costs.
 
 Create a profile once. Let opportunities find you.

@@ -73,3 +73,14 @@ Local verification: the final native XeLaTeX PDF was rendered at 1200×675 and a
 
 ## Final funnel alignment (2026-12-30)
 Slide 2: centered all four stage values and labels above their proportional bars; placed the three identical horizontal arrows in the gaps on the numeral row's vertical centerline. Preserved all counts, sources, meaning and the remaining 17 slides (pixel-identical at 1200×675). Reviewed every final slide individually for arrow direction and clearance, readability, consistent typography, spacing, clipping and overlap. The local 18-page XeLaTeX build and text-bound/collision validation passed; the clean Overleaf extraction reproduced all 18 rendered slides. Regenerated the PDF, Markdown and Overleaf ZIP; the workflow PNG is unchanged.
+
+## 16-slide submission consolidation (2026-12-30)
+Remove the separate pilot-metrics page while preserving the proposed employer pilot objective on go-to-market. Clarify AI applying on behalf of candidates throughout the deck, simplify the competition comparison to recognizable categories and products, and preserve the sourced market figures and hiring problem evidence. The earlier 18-slide version remains in Git history; detailed pilot measures stay in the pitch brief.
+
+Combined the former slide 14 (long-term advantage) with slide 13 (network growth). Kept the business model and funding priorities separate; moved the three proposed employer pilots into go-to-market, without repeating the network diagram. No change to market figures.
+
+Final visual review: all 16 native PDF slides inspected individually at their 960×540 rendering size. The last revision corrected padding in the competition and pilot panels, simplified the subscription language and removed redundant discount details. Slides 12–15 were re-rendered and inspected; the other twelve pages were pixel-identical. Native diagrams, arrows, labels, alignment, margins, and source footnotes were checked. 
+Final two-pass XeLaTeX compilation passed geometry, safe text bounds and collision checks; no horizontal overfull boxes. A clean extraction of the source ZIP separately compiled to an exact pixel match on all 16 pages. Markdown and the workflow image were generated from the final PDF. Minor underfull paragraph warnings do not result in visible clipping.
+
+Funding slide: make the investment rationale more concrete by identifying scaling, ongoing product operations, acquisition, introductory price subsidies during early adoption, and an operating reserve. Do not assert that a particular raise amount or a multi-year runway is sufficient absent a workload-derived budget.
+The revised funding slide was inspected at full size; the preceding 15 pages were pixel-identical to the reviewed build.
