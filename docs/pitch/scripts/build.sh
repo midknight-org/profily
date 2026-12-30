@@ -38,3 +38,4 @@ with pymupdf.open(sys.argv[1]) as repository, pymupdf.open(sys.argv[2]) as archi
         assert left.get_pixmap().samples == right.get_pixmap().samples, f"Archive slide {i} differs"
 print("Overleaf archive: every rendered slide matches the master PDF")
 CHECK
+

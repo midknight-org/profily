@@ -1,13 +1,12 @@
-\begin{pitchslide}{Applications run in the background}{The agent scans job openings and matches each one against candidate profiles.}{}
-
-\foreach \x/\num/\head/\body in {122/1/Discover/{Find new jobs},300/2/Match/{Check eligible candidates},478/3/Apply/{Tailor resumes and submit},656/4/Track/{Track replies and status},834/5/Notify/{Show next steps}}{
- \fill[Surface,rounded corners=12bp] (\x-75,238) rectangle (\x+75,364);
+\begin{pitchslide}{Your job search runs in the background}{The agent discovers new openings and checks candidate eligibility and preferences before applying.}{}
+\foreach \x/\num/\head/\body in {122/1/Discover/{Find fresh job openings},300/2/Match/{Check fit and eligibility},478/3/Apply/{Tailor truthful resumes and submit},656/4/Track/{Record replies and status},834/5/Notify/{Surface interviews and next steps}}{
+ \fill[Surface,rounded corners=12bp] (\x-75,238) rectangle (\x+75,376);
  \fill[Gold] (\x,198) circle (18bp);
  \node[font=\bfseries\fontsize{17bp}{19bp}\selectfont,text=Bg] at (\x,198) {\num};
- \ctxt{\x}{257}{126}{21}{Ink}{\bfseries}{\head}
- \ctxt{\x}{295}{126}{17}{Muted}{\mdseries}{\body}
+ \ctxt{\x}{257}{134}{21}{Ink}{\bfseries}{\head}
+ \ctxt{\x}{296}{130}{17}{Muted}{\mdseries}{\body}
 }
-\foreach \x in {197,375,553,731}{\draw[flowarrow] (\x+3,300)--(\x+24,300);}
-\txt{48}{410}{864}{28}{Green}{\bfseries}{Give candidates time to prepare for interviews.}
-\txt{48}{455}{864}{18}{Muted}{\mdseries}{Routine confirmations stay in the application history. Candidates see the next steps that matter.}
+\foreach \x in {197,375,553,731}{\draw[flowarrow] (\x+3,306)--(\x+24,306);}
+\txt{48}{408}{864}{26}{Green}{\bfseries}{Focus on interviews and life.}
+\txt{48}{449}{864}{18}{Muted}{\mdseries}{Routine confirmations stay in one application history. Relevant next steps reach the candidate.}
 \end{pitchslide}

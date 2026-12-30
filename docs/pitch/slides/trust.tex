@@ -1,10 +1,14 @@
-\begin{pitchslide}{Recruiter feedback reduces repeat screening}{A simple report or downvote records problems with a candidate profile.}{}
-
-\node[flowbox,text width=224bp,minimum height=104bp] (a) at (183,272) {\flowtitle{Recruiter feedback}\\[8bp]\flowbody{Report inaccurate information or downvote}};
-\node[flowbox,text width=224bp,minimum height=104bp] (b) at (480,272) {\flowtitlegold{Lower profile rank}\\[8bp]\flowbody{Reduce repeat review for that recruiter}};
-\node[flowbox,text width=224bp,minimum height=104bp] (c) at (777,272) {\flowtitle{Candidate notified}\\[8bp]\flowbody{Repeated reports prompt a profile correction}};
-\draw[flowarrow] (a.east)--(b.west);
-\draw[flowarrow] (b.east)--(c.west);
-\txt{48}{386}{864}{24}{Green}{\bfseries}{The goal is to surface genuine, relevant candidates.}
-\txt{48}{429}{864}{18}{Muted}{\mdseries}{Repeated reports across recruiters can inform credibility after review.}
+\begin{pitchslide}{Find genuine candidates, beyond polished resumes}{Search structured claims and assess credibility without relying on resume keywords.}{Planned verification capability and recruiter feedback model.}
+\txt{48}{177}{410}{22}{Gold}{\bfseries}{Candidate qualifications}
+\txt{48}{214}{410}{19}{Ink}{\mdseries}{Search actual skills, project experience and eligibility. Separate self-reported facts from independently verified claims.}
+\txt{48}{335}{410}{21}{Green}{\bfseries}{Verification badge}
+\txt{48}{371}{410}{18}{Muted}{\mdseries}{Authorized checkers can verify selected qualifications.}
+\draw[Line] (478,174)--(478,461);
+\txt{515}{177}{397}{22}{Gold}{\bfseries}{Recruiter feedback}
+\foreach \y/\h/\b in {218/{Report or downvote}/{Flag inaccurate information.},291/{Lower rank in that searcher's results}/{Reduce repeated screening.},364/{Request a correction}/{Repeated reports notify the candidate.}}{
+ \fill[Green] (520,\y+9) circle (4bp);
+ \txt{536}{\y}{376}{18}{Ink}{\bfseries}{\h}
+ \txt{536}{\y+26}{376}{16}{Muted}{\mdseries}{\b}
+}
+\txt{515}{444}{397}{15}{Muted}{\mdseries}{Cross-recruiter signals can inform credibility after review.}
 \end{pitchslide}

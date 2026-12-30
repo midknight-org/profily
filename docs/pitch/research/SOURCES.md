@@ -45,3 +45,12 @@ Do not add incumbent revenues, market caps, total staffing spend or hires to TAM
 
 ### AI application saturation
 - Ashby, [Recruiter Productivity, 2026 Talent Trends Report](https://www.ashbyhq.com/talent-trends-report/reports/2023-recruiter-productivity-trends-report): applications per hire tripled from 2021 to 2024 and remained above 300 in 2025. This does not isolate AI as the cause. The future willingness of employers to subscribe to structured candidate discovery is Profily's hypothesis, not an observed commercial result.
+
+
+## 18-slide revision: market evidence and decision
+- Fortune Business Insights, Recruitment Software Market, 2025 estimate $3.41B: https://www.fortunebusinessinsights.com/industry-reports/recruitment-software-market-100081
+- IMARC, Recruitment Software Market, 2025 estimate $2.5B: https://www.imarcgroup.com/recruitment-software-market
+- World Employment Confederation, Industry Impact Report 2026, 2.5M direct recruitment placements in 2024: https://weceurope.org/publication-post/industry-impact-report-2026/
+- India Press Information Bureau, 2026: 207,135 DPIIT-recognized startups as of 31 December 2025. Cumulative registrations, not the number of active hiring customers: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2227597&lang=1&reg=3
+- Eurostat, ICT specialists – statistics on hard-to-fill vacancies in enterprises, 2023 recruitment data: 57.5% of enterprises recruiting or trying to recruit ICT specialists reported difficulties filling vacancies. https://ec.europa.eu/eurostat/statistics-explained/index.php?title=ICT_specialists_-_statistics_on_hard-to-fill_vacancies_in_enterprises
+- Do not present the published software estimates as Profily TAM or sum them with agency placements or incumbent revenue. Bottom-up reachable revenue = active hiring teams in the chosen segments × validated annual subscription value; validate both inputs before asserting a number. The old US illustrative scenario remains historical research, not a deck claim.

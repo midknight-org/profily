@@ -56,3 +56,7 @@ AI makes applications cheaper and resumes easier to tailor. As apparent keyword 
 
 ### Single-deck publication decision (2026-12-30)
 The 16-page master is the only maintained pitch deck and Overleaf entry point. The prior concise version remains in Git history only. The pitch is the future structured-hiring investment vision; “launch in parallel” applies when that hiring product is opened, not to the currently accepted free Gmail-connected outreach release. No app feature flag, pricing, payment or release scope changes result from this document.
+
+
+## Approved 18-slide investor narrative (2026-12-30)
+Keep a single master deck, with no arbitrary slide limit. Lead with eliminating the need to apply, then the problem and AI-driven erosion of resume signals, followed by the commercial transition, shared profile workflow, candidate and founder use cases, adaptive information, credibility, market/category evidence, focused entry segment, competition, network growth, defensibility, business model, parallel acquisition, milestones and capital priorities. The closing line belongs on the capital slide. The two subscription products serve the same candidate network and may both be useful immediately. Generic application agents are a competitive risk, not a defensible moat. No claim of complete verification or actual adoption. Keep unvalidated pricing, fundraising amount, architecture and operational specifics out of the deck; preserve historical research and existing development decisions. The hiring vision is not a claim of the active release scope.

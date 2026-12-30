@@ -1,12 +1,12 @@
-\begin{pitchslide}{Both sides strengthen the hiring network}{Each candidate can receive value from external applications and direct invitations.}{}
-\fill[Surface,rounded corners=15bp] (48,193) rectangle (382,395);
-\txt{72}{216}{286}{23}{Gold}{\bfseries}{More candidates}
-\txt{72}{267}{286}{21}{Ink}{\mdseries}{A larger pool of profiles makes precise employer searches useful.}
-\fill[Surface,rounded corners=15bp] (578,193) rectangle (912,395);
-\txt{602}{216}{286}{23}{Gold}{\bfseries}{More employers}
-\txt{602}{267}{286}{21}{Ink}{\mdseries}{More direct opportunities give candidates a reason to join and stay current.}
-\draw[flowarrow,Gold,line width=2bp] (382,258)--(578,258);
-\draw[flowarrow,Green,line width=2bp] (578,337)--(382,337);
-\ctxt{480}{278}{180}{16}{Muted}{\mdseries}{Network effect}
-\ctxt{480}{436}{834}{21}{Green}{\bfseries}{Over time, more direct hiring can reduce the need for applications.}
+\begin{pitchslide}{Both sides strengthen the hiring network}{Candidate automation and real founder vacancies create independent reasons to join.}{Proposed network effect.}
+\node[flowbox,text width=228bp,minimum height=90bp] (a) at (188,247) {\flowtitlegold{More candidates}\\[6bp]\flowbody{Join for automatic applications}};
+\node[flowbox,text width=228bp,minimum height=90bp] (b) at (772,247) {\flowtitlegold{Better discovery}\\[6bp]\flowbody{More relevant profiles to search}};
+\node[flowbox,text width=228bp,minimum height=90bp] (c) at (772,410) {\flowtitle{More employers}\\[6bp]\flowbody{Join to hire directly}};
+\node[flowbox,text width=228bp,minimum height=90bp] (d) at (188,410) {\flowtitle{More opportunities}\\[6bp]\flowbody{Invitations attract candidates}};
+\draw[flowarrow,Gold] (a.east)--(b.west);
+\draw[flowarrow,Green] (b.south)--(c.north);
+\draw[flowarrow,Green] (c.west)--(d.east);
+\draw[flowarrow,Gold] (d.north)--(a.south);
+\ctxt{480}{303}{270}{25}{Green}{\bfseries}{Application-free hiring}
+\ctxt{480}{348}{230}{17}{Muted}{\mdseries}{More direct matches over time}
 \end{pitchslide}

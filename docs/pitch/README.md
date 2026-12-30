@@ -2,7 +2,7 @@
 
 Tracking: https://github.com/midknight-org/profily/issues/32
 
-The 16-page master (15 core slides and one market appendix) is the sole maintained pitch.
+The 18-page master is the sole maintained pitch.
 
 - [Master PDF](pdfs/profily-master.pdf)
 - [LaTeX entry point](master.tex), with editable slide files in `slides/`
@@ -15,6 +15,7 @@ Build in this directory with `bash scripts/build.sh` (XeLaTeX, TikZ, geometry, h
 
 After reviewing output, update `pdfs/profily-master.pdf`, `markdown/master.md`, `markdown/master-workflow.png` and `overleaf/profily-overleaf.zip` from the corresponding files in `build/`. No hosted Actions run is required for local compilation.
 
-This presentation describes the structured-hiring investment vision, not currently deployed features. The separate accepted outreach-first public release remains unchanged. No approved raise, price, runway, paying user count or pilot outcome has been supplied. The global benchmark refers to adjacent direct-recruitment agency spending, not Profily's measured addressable market. Validate cost, price, reachable market and commercial evidence before setting a fundraise.
+This presentation describes the structured-hiring investment vision, not currently deployed features. The separate accepted outreach-first public release remains unchanged. No approved raise, price, runway, paying user count or pilot outcome has been supplied. The global software estimates and direct-recruitment placement benchmark are category and adjacent-market evidence, not Profily’s measured addressable market. Validate cost, price, reachable market and commercial evidence before setting a fundraise.
 
 The earlier concise deck is superseded; its history remains available in Git.
+

@@ -1,15 +1,13 @@
-\begin{pitchslide}{Hiring wastes time on both sides}{}{Source: SmartRecruiters Global Recruitment Benchmarks 2025–2026. Global averages per opening.}
-\txt{48}{132}{410}{24}{Gold}{\bfseries}{Job seekers}
-\txt{48}{173}{396}{22}{Ink}{\mdseries}{Hours spent on repeated forms and resumes instead of preparing for interviews.}
-\draw[Line] (480,130)--(480,272);
-\txt{516}{132}{396}{24}{Gold}{\bfseries}{Founders and recruiters}
-\txt{516}{173}{396}{22}{Ink}{\mdseries}{Founders want to hire without HR. Too many resumes and too few suitable applicants.}
-\txt{48}{291}{864}{16}{Muted}{\bfseries}{AVERAGE HIRING FUNNEL}
-\fill[Surface,rounded corners=12bp] (48,320) rectangle (912,455);
-\foreach \x/\n/\s/\c in {192/73/Applications/Ink,480/3/Interviews/Gold,768/1/Offer/Green}{
- \ctxt{\x}{336}{240}{43}{\c}{\bfseries}{\n}
- \ctxt{\x}{401}{240}{18}{Muted}{\mdseries}{\s}
+\begin{pitchslide}{Hiring wastes time on both sides}{Qualified candidates can disappear in the volume, while specialist roles may attract too few.}{Source: SmartRecruiters, Global Recruitment Benchmarks 2025–2026, global averages per opening.}
+\foreach \x/\heading/\body in {48/{Job seekers}/{Repeated forms, accounts and resumes take time away from interview preparation.},344/{Recruiters}/{Too many unsuitable applications obscure genuine talent.},640/{Founders}/{Hiring without HR should not mean days spent screening resumes.}}{
+ \txt{\x}{179}{260}{23}{Gold}{\bfseries}{\heading}
+ \txt{\x}{223}{260}{19}{Ink}{\mdseries}{\body}
 }
-\draw[flowarrow] (330,379)--(376,379);
-\draw[flowarrow] (618,379)--(664,379);
+\draw[Line] (328,178)--(328,306); \draw[Line] (624,178)--(624,306);
+\txt{48}{337}{864}{15}{Muted}{\bfseries}{AVERAGE HIRING FUNNEL}
+\foreach \x/\n/\s/\c in {192/73/Applications/Ink,480/3/Interviews/Gold,768/1/Offer/Green}{
+ \ctxt{\x}{365}{235}{49}{\c}{\bfseries}{\n}
+ \ctxt{\x}{430}{235}{19}{Muted}{\mdseries}{\s}
+}
+\draw[flowarrow] (310,407)--(360,407); \draw[flowarrow] (600,407)--(650,407);
 \end{pitchslide}

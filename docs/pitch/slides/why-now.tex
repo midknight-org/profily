@@ -1,15 +1,12 @@
-\begin{pitchslide}{AI makes genuine candidate fit harder to judge}{As application volume grows, reliable screening becomes more valuable}{Sources: Ashby 2026 Recruiter Productivity Report (2021–2024); Tsenta AI Disclosure (Dec 2026).}
-
-\txt{48}{176}{365}{17}{Muted}{\bfseries}{APPLICATIONS PER HIRE}
-\txt{48}{212}{350}{88}{Gold}{\bfseries}{3×}
-\txt{48}{322}{350}{19}{Ink}{\mdseries}{Increase from 2021 to 2024 across Ashby customers.}
-\draw[Line,line width=1bp] (430,170)--(430,390);
-\txt{464}{176}{448}{23}{Ink}{\bfseries}{AI scales applications}
-\txt{464}{216}{448}{19}{Muted}{\mdseries}{Agents can tailor resumes to job descriptions and submit applications at scale.}
-\draw[Line] (464,282)--(912,282);
-\txt{464}{296}{448}{23}{Ink}{\bfseries}{Apparent fit loses meaning}
-\txt{464}{336}{448}{19}{Muted}{\mdseries}{Resumes can look aligned even when a candidate lacks the required skills or experience.}
-\fill[Gold!10!Surface,rounded corners=12bp] (48,408) rectangle (912,485);
-\txt{68}{418}{824}{21}{Green}{\bfseries}{Profily's opportunity}
-\txt{68}{451}{824}{17}{Ink}{\mdseries}{Employers may pay to discover suitable candidates through structured facts and credibility signals.}
+\begin{pitchslide}{When every resume looks suitable}{AI lowers the cost of applying. Keyword matching becomes a weaker signal of genuine fit.}{Source: Ashby, 2026 Talent Trends: Recruiter Productivity (2021–2024). Volume growth does not isolate AI as its cause.}
+\txt{48}{177}{270}{17}{Muted}{\bfseries}{APPLICATIONS PER HIRE}
+\txt{48}{213}{270}{85}{Gold}{\bfseries}{3×}
+\txt{48}{325}{275}{20}{Ink}{\mdseries}{Growth from 2021 to 2024 across Ashby customers.}
+\draw[Line] (347,175)--(347,465);
+\foreach \y/\h/\b in {180/{AI makes applying easy}/{Browser agents can find jobs, tailor resumes and submit applications at scale.},278/{Apparent fit becomes common}/{Resumes can match the job description even when experience or interest does not.},376/{Employers need better signals}/{More screening may still miss qualified people. Direct discovery becomes attractive.}}{
+ \fill[Gold] (380,\y+13) circle (5bp);
+ \txt{398}{\y}{514}{23}{Ink}{\bfseries}{\h}
+ \txt{398}{\y+35}{514}{18}{Muted}{\mdseries}{\b}
+}
+\draw[Line] (380,198)--(380,278); \draw[Line] (380,296)--(380,376);
 \end{pitchslide}
