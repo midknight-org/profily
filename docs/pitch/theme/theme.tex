@@ -1,0 +1,32 @@
+\documentclass{article}
+\usepackage[paperwidth=960bp,paperheight=540bp,margin=0bp]{geometry}
+\usepackage{fontspec}
+\setmainfont{Lato}
+\usepackage{tikz}
+\usepackage{hyperref}
+\hypersetup{hidelinks}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\hyphenpenalty=10000\exhyphenpenalty=10000\emergencystretch=10pt
+\definecolor{Bg}{HTML}{17121D}
+\definecolor{Surface}{HTML}{241B2D}
+\definecolor{Line}{HTML}{4A3A55}
+\definecolor{Ink}{HTML}{FFF8ED}
+\definecolor{Muted}{HTML}{BDB1C7}
+\definecolor{Gold}{HTML}{FFCA7B}
+\definecolor{Green}{HTML}{39D58A}
+\definecolor{Violet}{HTML}{A78BFA}
+\newcommand{\txt}[7]{\node[anchor=north west,inner sep=0pt,outer sep=0pt,text width=#3bp,align=left,text=#5,font=\fontsize{#4bp}{\dimexpr #4bp*6/5\relax}\selectfont#6] at (#1,#2) {#7};}
+\newcommand{\panel}[5]{\draw[fill=#5,draw=Line,line width=.8bp,rounded corners=14bp] (#1,#2) rectangle ({#1+#3},{#2+#4});}
+\newcounter{slide}
+\newenvironment{pitchslide}[3]{\clearpage\stepcounter{slide}\noindent\begin{tikzpicture}[remember picture,overlay,x=1bp,y=-1bp]
+\begin{scope}[shift={(current page.north west)}]
+\fill[Bg] (0,0) rectangle (960,540);
+\txt{48}{25}{350}{12}{Gold}{\bfseries}{PROFILY}
+\txt{48}{54}{864}{34}{Ink}{\bfseries}{#1}
+\fill[Gold] (48,103) rectangle (94,106);
+\txt{48}{120}{864}{19}{Muted}{\mdseries}{#2}
+\txt{48}{505}{815}{10}{Muted}{\mdseries}{#3}
+\node[anchor=north east,inner sep=0,text=Muted,font=\fontsize{11bp}{13bp}\selectfont] at (912,505) {\arabic{slide}};
+}{\end{scope}\end{tikzpicture}\null\vfill}
+\newenvironment{coverpage}{\clearpage\stepcounter{slide}\noindent\begin{tikzpicture}[remember picture,overlay,x=1bp,y=-1bp]\begin{scope}[shift={(current page.north west)}]}{\end{scope}\end{tikzpicture}\null\vfill}

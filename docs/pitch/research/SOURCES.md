@@ -1,0 +1,36 @@
+# Research record (2026-12-30)
+
+## Primary and contemporary evidence
+- SmartRecruiters, Global Recruitment Benchmarks 2025–2026: 73 applicants, 3 interviewed, 1 offer per role. Earlier research covered 89M applications, 1.5M jobs, 95 countries. This is an aggregate, not an early-career or startup-specific funnel. https://ta.smartrecruiters.com/rs/664-NIC-529/images/Recruiting-Benchmarks%202025-2026.pdf https://customers.smartrecruiters.com/discussion/2616/recruiting-benchmarks-2025
+- Ashby 2026 Talent Trends: applications per hire tripled 2021–2024 and remained elevated; 52% of hires inbound across Ashby customers; referred/internal candidates more likely to progress interview-to-offer. This refutes the broad claim that most hiring is through referrals. https://www.ashbyhq.com/ashby-one/2026/san-francisco/talent-trends-inside-the-data-shaping-hiring-today
+- Microsoft FY2026 annual report: LinkedIn $19,817 million revenue, FY2025 $17,812 million. Includes all LinkedIn offerings, not recruiter revenue alone. https://www.microsoft.com/investor/reports/ar26/index.html
+- Recruit FY2025 (ended Mar 31 2026) HR Technology segment $9,674M; parent company includes staffing and marketing matching. https://recruit-holdings.com/en/ir/library/upload/Recruit_202603Q4_summary_en.html
+- PitchBook, Recruit parent market capitalization $140B as of Dec 25 2026; public valuation, not addressable market or comparable startup valuation. https://pitchbook.com/profiles/company/57356-74
+- US Census 2025 ABS, reference year 2024, approximately 6M employer firms; December 2026 press release. https://cdn.www.census.gov/newsroom/press-releases/2026/characteristics-of-employer-and-nonemployer-business-owners.html
+- BLS JOLTS, 59.044M US private hires in 2025 (hires, not unique people or paying customers). https://www.bls.gov/news.release/jolts.t17.htm
+
+## Market model
+TAM ceiling: 6M US employers x $1,200 annual employer subscription (assumed $100/month) = $7.2B. This is a maximum illustrative revenue scenario, not a measured market spend. SAM: hypothetical 5% of employer universe = 300k x $1,200 = $360M. SOM: illustrative 1,000 paying employers x $1,200 = $1.2M ARR (0.33% of SAM, not a time-bound forecast). All pricing, adoption, reachable share and geography assumptions must be tested. Candidate revenue excluded to avoid double-counting. Initial founder-led technical hiring segment needs independently measured firm counts, candidate density and willingness to pay. Sensitivity: 1k employers at $50/$100/$150 monthly = $0.6M/$1.2M/$1.8M ARR.
+Do not add incumbent revenues, market caps, total staffing spend or hires to TAM.
+
+## Competition
+- Tsenta https://tsenta.com/pricing and https://tsenta.com/ai-disclosure: 25 lifetime free; global published $19/600, $39/1500, $99/4500 per 30 days, Power enables autonomous selection/submission, region varies. Supports MCP and CLI; practical overlap with Profily automation, no assertion that recruiter discovery is absent everywhere. https://help.tsenta.com/plans-and-pricing
+- Wellfound Reach https://help.wellfound.com/article/1215-what-is-wellfound-reach: AI sourcing from external and opt-in candidate pools, startup outreach, skills inference; very close competing employer experience.
+- Fika Jobs https://techcrunch.com/2026/06/23/fika-jobs-raises-4m-to-build-a-video-first-hiring-platform-where-ai-agents-interview-candidates/ : $4M pre-seed, reusable candidate profiles and video AI interviews. No complete fundraising deck verified.
+- Other alternatives to validate in customer interviews: Simplify, JobCopilot, LinkedIn Recruiter, Indeed Smart Sourcing, Instahyre, Mercor and employment verification providers such as Checkr. Category-level comparison, not exhaustive feature test.
+
+## Investor guidance and funded deck evidence
+- YC design guide: https://www.ycombinator.com/library/4T-how-to-design-a-better-pitch-deck — prioritize 5–7 memorable ideas, make slides legible and simple.
+- YC seed fundraising guide: https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising
+- Sequoia: https://sequoiacap.com/article/writing-a-business-plan — purpose, problem, solution, why now, market, competition, business model, team, financials, vision.
+- Sequoia investor presentation: https://articles.sequoiacap.com/how-to-present-to-investors — bottom-up market and candid competition; leave room for discussion.
+- Reported actual 2025 pre-seed deck: ThriveAI $1.2M, 16 slides, May 2025; narrow agent role, reliability and founder credentials. https://www.businessinsider.com/pitch-deck-ai-product-management-startup-thriveai-preseed-round-2025-5
+- RMFG $4.5M pre-seed, Dec 2025, publicly redacted 18 slides; concrete customer/production outcomes. https://www.businessinsider.com/rmfg-texas-ai-manufacturing-startup-pitch-deck-2025-12
+- Dalet Labs $7M pre-seed late 2025, reported Oct 2026; five-page presentation, founder expertise plus technology shift. https://www.businessinsider.com/dalet-labs-raises-preseed-millions-shopping-app-scene-pitch-deck-2026-10
+- Fika Jobs funded June 2026, but no public deck verified (above). Other publicly posted 2026 pre-seed decks with unverified funding outcomes were excluded. These are press-reported examples, not a comprehensive slide-by-slide statistical sample.
+- Practical structure: cover, problem, why now, shared solution early; show candidate journey and founder filter before market. One business model slide. Master adds product evidence, TAM/SAM/SOM, risks, economics and milestones. No invented outcomes. One main claim and at most 2–3 supporting peer elements per slide; evidence qualifier on same slide. Short deck 12 slides, detailed deck 26 including two appendices.
+
+## Repository sources and scope
+- docs/PRD.md, docs/PRODUCT-STRATEGY.md, docs/PRODUCT-AUDIT.md, docs/JOB-FEED-AUTOMATION-DECISION.md, docs/ADR-2026-11-03-OUTREACH-FIRST-LAUNCH.md, issues #5 #7 #9 #10 #12 #13 #20 #22 #23 #24 #28 #29.
+- Existing current public scope is personalized one-to-one Gmail-connected outreach, Free only; separate Google auth and gmail.send. Hiring marketplace and auto-apply deferred. #24 controlled portal tests, #28 controlled packaged browser checks, not production acceptance. No application code or release decisions changed by investor materials.
+- Founder anecdote, candidate preferences and proposed long-term positioning from conversation summarized in issue #32.
