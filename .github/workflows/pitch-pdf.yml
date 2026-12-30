@@ -23,4 +23,6 @@ jobs:
           path: |
             docs/pitch/build/master.pdf
             docs/pitch/build/investor.pdf
+            docs/pitch/build/*.md
+            docs/pitch/build/*-workflow.png
           if-no-files-found: error

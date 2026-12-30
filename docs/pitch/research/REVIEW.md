@@ -20,3 +20,7 @@ Native XeLaTeX compilation, two passes per deck, 26 and 12 pages. Review at slid
 ## Decision
 
 Investor-ready *narrative draft*, not a guaranteed investment outcome. The strongest investment case is a standalone acquisition wedge that produces useful structured profiles, then employer-side recurring revenue even as manual applications decline. The largest remaining objections are actual live reliability, differentiated matching economics, paid employer demand, credible market segmentation and an explicit funding ask/runway. No invented traction, price or financial forecast.
+
+## Follow-up: shared matching workflow
+
+Both decks now show the candidate giving context to the AI profile agent, the shared candidate data and filters, and two branches for eligible job applications and recruiter invitations. The employer example explicitly supports manual filters and natural-language requirements, and the master profile evolution slide uses plain language. Three layout/copy passes refined arrows, headings, and reading order. The final local XeLaTeX build passed the existing checks for both 26 and 12-page PDFs. Every page was rendered; changed pages (master 5, 6, 7, 9 and investor 4, 5, 6) were inspected at slide resolution. The remaining 31 pages were pixel-identical to the previously reviewed PDFs; contact sheets were reviewed again. Same local build produced the 26 and 12-section Markdown transcripts plus the exact rendered workflow PNGs. No Actions run was required. The workflow and employer use case remain proposed, not claimed live.

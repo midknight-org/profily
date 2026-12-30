@@ -34,3 +34,6 @@
 - [ ] CI builds both PDFs and uploads artifacts
 - [ ] Investor challenge pass and evidence audit documented; missing inputs clearly marked
 - [ ] Update issue with links, commit and review results; retain open for ongoing iteration.
+
+## Shared workflow visualization (follow-up)
+Both decks must show the candidate providing context, an AI profile agent structuring and confirming it, and one shared set of filterable data powering the application agent and recruiter discovery. The candidate side uses the shared criteria to evaluate listings; the recruiter side can use manual or natural-language filters to identify and invite aligned, interested candidates. No SQL or infrastructure details in this investor-facing diagram. Produce both decks locally from the same LaTeX source and export Markdown companions from the actual typeset slides, including the rendered workflow. Keep the two decks and snapshots synchronized.
