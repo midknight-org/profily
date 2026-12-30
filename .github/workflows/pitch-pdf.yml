@@ -11,10 +11,12 @@ jobs:
       - name: Install LaTeX and validation tools
         run: |
           sudo apt-get update
-          sudo apt-get install -y texlive-xetex texlive-pictures fonts-lato python3-pymupdf
+          sudo apt-get install -y texlive-xetex texlive-pictures fonts-lato python3-venv
+          python3 -m venv .venv-pitch
+          .venv-pitch/bin/pip install --no-cache-dir pymupdf
       - name: Build and validate
         env:
-          PYTHON: /usr/bin/python3
+          PYTHON: ${{ github.workspace }}/.venv-pitch/bin/python
         run: bash docs/pitch/scripts/build.sh
       - name: Upload presentations
         uses: actions/upload-artifact@v4

@@ -1,6 +1,9 @@
 import sys
 from pathlib import Path
-import fitz
+try:
+    import pymupdf as fitz
+except ImportError:
+    import fitz
 
 def validate(path, count):
     doc=fitz.open(path)

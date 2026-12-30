@@ -6,7 +6,10 @@ rendered page, preserving connectors that a text transcript cannot express.
 """
 import argparse
 from pathlib import Path
-import fitz
+try:
+    import pymupdf as fitz
+except ImportError:
+    import fitz
 
 def export(pdf, output):
     output.parent.mkdir(parents=True, exist_ok=True)
