@@ -20,6 +20,9 @@ done
 
 "${PYTHON:-python3}" scripts/package_overleaf.py --output build/profily-overleaf.zip
 
+rm -rf build/overleaf && mkdir -p build/overleaf
+"${PYTHON:-python3}" -m zipfile -e build/profily-overleaf.zip build/overleaf
+
 overleaf_tmp=$(mktemp -d)
 trap 'rm -rf "$overleaf_tmp"' EXIT
 "${PYTHON:-python3}" -m zipfile -e build/profily-overleaf.zip "$overleaf_tmp"
