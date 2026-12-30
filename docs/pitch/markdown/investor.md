@@ -44,25 +44,27 @@ Offer
 
 *Source: SmartRecruiters Global Recruitment Benchmarks 2025–2026. Global averages per opening.*
 
-## 3. AI makes application volume a bigger problem
+## 3. AI makes genuine candidate fit harder to judge
 
-The cost of applying is falling faster than the time available to evaluate applicants.
+As application volume grows, reliable screening becomes more valuable
 
 APPLICATIONS PER HIRE 3×
 
 Increase from 2021 to 2024 across Ashby customers.
 
-More applications
+AI scales applications
 
-AI agents can find jobs, tailor resumes and submit forms at scale.
+Agents can tailor resumes to job descriptions and submit applications at scale.
 
-Weaker screening signals
+Apparent fit loses meaning
 
-Keyword-optimized resumes make it harder to distinguish genuine skills and alignment.
+Resumes can look aligned even when a candidate lacks the required skills or experience.
 
-Profily matches structured candidate facts before applications or invitations.
+Profily's opportunity
 
-*Sources: Ashby 2026 Talent Trends (2021–2024); Tsenta AI Disclosure (Dec 2026).*
+Employers may pay to discover suitable candidates through structured facts and credibility signals.
+
+*Sources: Ashby 2026 Recruiter Productivity Report (2021–2024); Tsenta AI Disclosure (Dec 2026).*
 
 ## 4. One profile powers both sides
 

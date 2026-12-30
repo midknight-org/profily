@@ -15,3 +15,7 @@ Build in this directory with `bash scripts/build.sh` (XeLaTeX, Lato, TikZ, geome
 Investor narrative draft: no approved raise, price, runway, paid user counts, pilot outcomes or team roster supplied. The global market benchmark is adjacent direct recruitment agency revenue, not a measured addressable market. Hypothetical revenue scenarios and funding inputs are kept in internal research and issues, not investor slides. Validate cost, price, reachable market and commercial evidence before setting a fundraise.
 
 The local build also exports Markdown transcripts and the exact rendered workflow diagram from each freshly compiled LaTeX PDF. See [master](markdown/master.md) and [investor](markdown/investor.md). After reviewing the output, copy the corresponding files from `build/` into `pdfs/` and `markdown/`; no GitHub Actions run is required.
+
+## Overleaf collaboration
+
+Download [profily-overleaf.zip](overleaf/profily-overleaf.zip), then upload it as a new Overleaf project. Set the compiler to XeLaTeX and select either root document (`investor.tex` or `master.tex`). See [OVERLEAF.md](OVERLEAF.md). The source-only package includes the shared slides, theme and bundled Lato fonts (with OFL license), without internal research or build artifacts. Regenerate it with `python3 scripts/package_overleaf.py` after changes.
