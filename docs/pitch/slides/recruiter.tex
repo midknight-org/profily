@@ -1,24 +1,24 @@
-\begin{pitchslide}{Hire directly without an HR department}{Founders specify what they need, then select candidates who match.}{}
-
-\txt{48}{168}{402}{17}{Muted}{\bfseries}{TRADITIONAL HIRING}
-\txt{48}{200}{400}{22}{Ink}{\bfseries}{Post a job}
-\draw[flowarrow] (65,234)--(65,255);
-\txt{48}{266}{400}{22}{Ink}{\bfseries}{Collect and scan resumes}
-\draw[flowarrow] (65,300)--(65,321);
-\txt{48}{332}{400}{22}{Ink}{\bfseries}{Screen the applicant pool}
-\txt{48}{387}{400}{18}{Muted}{\mdseries}{Resume scanning and ATS matching add time and cost before qualified candidates are contacted.}
-\draw[Line] (471,163)--(471,470);
-\panel{492}{165}{420}{307}{Surface}
-\txt{512}{181}{380}{16}{Gold}{\bfseries}{PROFILY  /  ILLUSTRATIVE SEARCH}
-\txt{512}{213}{380}{19}{Ink}{\mdseries}{“Find engineers open to startups, with TypeScript experience and availability within 30 days.”}
-\draw[Line] (512,280)--(892,280);
-\txt{512}{292}{380}{16}{Muted}{\bfseries}{Skills: TypeScript     Availability: 30 days}
-\foreach \y/\l in {337/{Candidate A   ·   Matches requirements},375/{Candidate B   ·   Matches requirements}}{
- \draw[Green,line width=1bp,rounded corners=2bp] (513,\y) rectangle (527,\y+14);
- \draw[Green,line width=1.5bp] (516,\y+7)--(519,\y+10)--(524,\y+4);
- \txt{539}{\y-2}{350}{16}{Ink}{\mdseries}{\l}
+\begin{pitchslide}{Founders can find candidates directly}{Search by actual requirements instead of screening a pile of resumes.}{}
+\txt{48}{174}{335}{20}{Muted}{\bfseries}{Traditional hiring}
+\txt{48}{214}{335}{23}{Ink}{\bfseries}{Post a vacancy}
+\draw[flowarrow] (62,247)--(62,267);
+\txt{48}{279}{335}{23}{Ink}{\bfseries}{Scan resumes}
+\draw[flowarrow] (62,312)--(62,332);
+\txt{48}{344}{335}{23}{Ink}{\bfseries}{Screen applicants}
+\txt{48}{411}{335}{18}{Muted}{\mdseries}{Resume scanning and ATS matching add time and cost.}
+\panel{420}{160}{492}{319}{Surface}
+\txt{442}{180}{448}{15}{Gold}{\bfseries}{ILLUSTRATIVE SEARCH}
+\txt{442}{210}{448}{21}{Ink}{\mdseries}{“TypeScript engineers open to startups, available in 30 days.”}
+\draw[Line] (442,270)--(890,270);
+\txt{442}{283}{448}{17}{Muted}{\mdseries}{Skills: TypeScript \quad Availability: 30 days}
+% Coordinate baseline-centered rows, one font, stable x and y.
+\foreach \y/\name in {340/{Candidate A},385/{Candidate B}}{
+ \fill[Bg,rounded corners=7bp] (442,\y-19) rectangle (890,\y+19);
+ \draw[Green,rounded corners=2bp,line width=1.1bp] (456,\y-8) rectangle (472,\y+8);
+ \draw[Green,line width=1.5bp,line cap=round,line join=round] (459,\y)--(463,\y+4)--(469,\y-4);
+ \node[anchor=west,inner sep=0pt,font=\fontsize{17bp}{21bp}\selectfont\bfseries,text=Ink] at (486,\y) {\name};
+ \node[anchor=east,inner sep=0pt,font=\fontsize{16bp}{20bp}\selectfont,text=Muted] at (875,\y) {Matches criteria};
 }
-\fill[Green,rounded corners=6bp] (512,418) rectangle (892,454);
-\ctxt{702}{426}{360}{16}{Bg}{\bfseries}{Send invitations to selected candidates}
-\txt{48}{473}{420}{15}{Green}{\bfseries}{Reports lower a profile’s rank for that recruiter.}
+\fill[Green,rounded corners=7bp] (442,421) rectangle (890,455);
+\node[font=\fontsize{17bp}{21bp}\selectfont\bfseries,text=Bg] at (666,438) {Send invitations to selected candidates};
 \end{pitchslide}

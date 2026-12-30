@@ -11,7 +11,9 @@ for deck in master investor; do
     done
   fi
 done
-"${PYTHON:-python3}" scripts/validate.py build/master.pdf 17 build/investor.pdf 12
+master_count=$(grep -Fc '\input{slides/' master.tex)
+investor_count=$(grep -Fc '\input{slides/' investor.tex)
+"${PYTHON:-python3}" scripts/validate.py build/master.pdf "$master_count" build/investor.pdf "$investor_count"
 for deck in master investor; do
   "${PYTHON:-python3}" scripts/export_markdown.py "build/$deck.pdf" "build/$deck.md"
 done

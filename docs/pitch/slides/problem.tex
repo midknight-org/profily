@@ -1,25 +1,15 @@
-\begin{pitchslide}{Hiring wastes time before the interview}{The same hiring process creates friction for candidates, recruiters and founders.}{Source: SmartRecruiters Global Recruitment Benchmarks 2025–2026 (global aggregate, role-level outcomes vary).}
-
-\txt{48}{166}{440}{21}{Gold}{\bfseries}{Job seekers}
-\txt{48}{200}{440}{19}{Ink}{\mdseries}{Repeated forms, accounts and tailored resumes consume interview preparation time.}
-\draw[Line] (48,262)--(470,262);
-\txt{48}{276}{440}{21}{Gold}{\bfseries}{Recruiters}
-\txt{48}{310}{440}{19}{Ink}{\mdseries}{Popular roles attract too many applicants. Specialist roles may receive too few suitable candidates.}
-\draw[Line] (48,380)--(470,380);
-\txt{48}{393}{440}{21}{Gold}{\bfseries}{Founders}
-\txt{48}{427}{440}{19}{Ink}{\mdseries}{They want to hire directly without an HR team or days spent screening resumes.}
-\panel{505}{165}{407}{315}{Surface}
-\txt{527}{187}{363}{17}{Muted}{\bfseries}{GLOBAL AVERAGE PER OPENING}
-\txt{527}{222}{130}{40}{Ink}{\bfseries}{73}
-\txt{637}{237}{253}{18}{Muted}{\mdseries}{Applicants}
-\fill[Violet,rounded corners=3bp] (527,273) rectangle (890,287);
-\txt{527}{297}{130}{33}{Gold}{\bfseries}{3}
-\txt{637}{306}{253}{18}{Muted}{\mdseries}{Interviews}
-\fill[Line,rounded corners=3bp] (527,342) rectangle (890,356);
-\fill[Gold,rounded corners=3bp] (527,342) rectangle (542,356);
-\txt{527}{366}{130}{33}{Green}{\bfseries}{1}
-\txt{637}{375}{253}{18}{Muted}{\mdseries}{Offer}
-\fill[Line,rounded corners=3bp] (527,411) rectangle (890,425);
-\fill[Green,rounded corners=3bp] (527,411) rectangle (532,425);
-\txt{527}{444}{365}{13}{Muted}{\mdseries}{Qualified applicants can get lost in the volume.}
+\begin{pitchslide}{Hiring wastes time on both sides}{}{Source: SmartRecruiters Global Recruitment Benchmarks 2025–2026. Global averages per opening.}
+\txt{48}{132}{410}{24}{Gold}{\bfseries}{Job seekers}
+\txt{48}{173}{396}{22}{Ink}{\mdseries}{Hours spent on repeated forms and resumes instead of preparing for interviews.}
+\draw[Line] (480,130)--(480,272);
+\txt{516}{132}{396}{24}{Gold}{\bfseries}{Founders and recruiters}
+\txt{516}{173}{396}{22}{Ink}{\mdseries}{Founders want to hire without HR. Too many resumes and too few suitable applicants.}
+\txt{48}{291}{864}{16}{Muted}{\bfseries}{AVERAGE HIRING FUNNEL}
+\fill[Surface,rounded corners=12bp] (48,320) rectangle (912,455);
+\foreach \x/\n/\s/\c in {192/73/Applications/Ink,480/3/Interviews/Gold,768/1/Offer/Green}{
+ \ctxt{\x}{336}{240}{43}{\c}{\bfseries}{\n}
+ \ctxt{\x}{401}{240}{18}{Muted}{\mdseries}{\s}
+}
+\draw[flowarrow] (330,379)--(376,379);
+\draw[flowarrow] (618,379)--(664,379);
 \end{pitchslide}

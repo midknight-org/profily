@@ -1,12 +1,12 @@
-\begin{pitchslide}{A candidate network grows into a hiring network}{Hands-free applications deliver value before employers join.}{}
-
-\node[flowbox,text width=238bp,minimum height=103bp] (a) at (190,227) {\flowtitlegold{Acquire candidates}\\[6bp]\flowbody{Automate their existing job search}};
-\node[flowbox,text width=238bp,minimum height=103bp] (b) at (770,227) {\flowtitle{Grow the profile pool}\\[6bp]\flowbody{More current candidate data}};
-\node[flowbox,text width=238bp,minimum height=103bp] (c) at (770,397) {\flowtitle{Attract employers}\\[6bp]\flowbody{Find matching talent and send invites}};
-\node[flowbox,text width=238bp,minimum height=103bp] (d) at (190,397) {\flowtitlegold{Direct opportunities}\\[6bp]\flowbody{Less dependence on external applications}};
-\draw[flowarrow,Gold] (a.east)--(b.west);
-\draw[flowarrow,Gold] (b.south)--(c.north);
-\draw[flowarrow,Green] (c.west)--(d.east);
-\draw[flowarrow,Green] (d.north)--(a.south);
-\ctxt{480}{284}{190}{20}{Green}{\bfseries}{Proposed network effect}
+\begin{pitchslide}{Both sides strengthen the hiring network}{Each candidate can receive value from external applications and direct invitations.}{}
+\fill[Surface,rounded corners=15bp] (48,193) rectangle (382,395);
+\txt{72}{216}{286}{23}{Gold}{\bfseries}{More candidates}
+\txt{72}{267}{286}{21}{Ink}{\mdseries}{A larger pool of profiles makes precise employer searches useful.}
+\fill[Surface,rounded corners=15bp] (578,193) rectangle (912,395);
+\txt{602}{216}{286}{23}{Gold}{\bfseries}{More employers}
+\txt{602}{267}{286}{21}{Ink}{\mdseries}{More direct opportunities give candidates a reason to join and stay current.}
+\draw[flowarrow,Gold,line width=2bp] (382,258)--(578,258);
+\draw[flowarrow,Green,line width=2bp] (578,337)--(382,337);
+\ctxt{480}{278}{180}{16}{Muted}{\mdseries}{Network effect}
+\ctxt{480}{436}{834}{21}{Green}{\bfseries}{Over time, more direct hiring can reduce the need for applications.}
 \end{pitchslide}

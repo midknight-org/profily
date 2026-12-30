@@ -6,9 +6,9 @@ Generated from the compiled LaTeX source. The PDF remains the visual presentatio
 
 PROFILY / PRE-SEED
 
-Hands-free applications today. Direct hiring tomorrow.
+Hands-free applications. Direct hiring.
 
-A hiring network built around what people can do, not piles of resumes.
+A hiring network built around what people can do.
 
 December 2026
 
@@ -18,31 +18,31 @@ Relevant jobs
 
 Next steps
 
-## 2. Hiring wastes time before the interview
-
-The same hiring process creates friction for candidates, recruiters and founders.
+## 2. Hiring wastes time on both sides
 
 Job seekers
 
-Repeated forms, accounts and tailored resumes consume interview preparation time.
+Hours spent on repeated forms and resumes instead of preparing for interviews.
 
-Recruiters
+Founders and recruiters
 
-Popular roles attract too many applicants. Specialist roles may receive too few suitable candidates.
+Founders want to hire without HR. Too many resumes and too few suitable applicants.
 
-Founders
+AVERAGE HIRING FUNNEL
 
-They want to hire directly without an HR team or days spent screening resumes.
+73
 
-GLOBAL AVERAGE PER OPENING 73 Applicants
+Applications
 
-3 Interviews
+3
 
-1 Offer
+Interviews
 
-Qualified applicants can get lost in the volume.
+1
 
-*Source: SmartRecruiters Global Recruitment Benchmarks 2025–2026 (global aggregate, role-level outcomes vary).*
+Offer
+
+*Source: SmartRecruiters Global Recruitment Benchmarks 2025–2026. Global averages per opening.*
 
 ## 3. AI makes application volume a bigger problem
 
@@ -66,7 +66,7 @@ Profily matches structured candidate facts before applications or invitations.
 
 ## 4. One profile powers both sides
 
-Proposed product workflow: one shared set of candidate data and filters.
+The same candidate information supports applications and direct invitations.
 
 Candidate context
 
@@ -74,19 +74,21 @@ Experience, skills, preferences
 
 Profile agent
 
-Organizes facts; asks for gaps
+Organizes facts, asks for gaps
 
-Shared candidate data and filters
+Shared profile
 
-Searchable facts, eligibility and availability
+Searchable data and eligibility filters
 
-Job application agent
+Updated as new facts arrive
 
-Find jobs, match eligible candidates, apply and track next steps
+Application agent
 
-Recruiter dashboard
+Find jobs, match candidates, apply
 
-Set filters (manual or AI), select candidates and send invitations
+Recruiter search
+
+Filter manually or with AI, invite matches
 
 ![Shared matching workflow rendered from LaTeX](master-workflow.png)
 
@@ -124,37 +126,35 @@ Notify
 
 Show next steps
 
-Focus on interviews, not application forms.
+Give candidates time to prepare for interviews.
 
 Routine confirmations stay in the application history. Candidates see the next steps that matter.
 
-## 6. Hire directly without an HR department
+## 6. Founders can find candidates directly
 
-Founders specify what they need, then select candidates who match.
+Search by actual requirements instead of screening a pile of resumes.
 
-TRADITIONAL HIRING
+Traditional hiring
 
-Post a job
+Post a vacancy
 
-Collect and scan resumes
+Scan resumes
 
-Screen the applicant pool
+Screen applicants
 
-Resume scanning and ATS matching add time and cost before qualified candidates are contacted.
+Resume scanning and ATS matching add time and cost.
 
-PROFILY / ILLUSTRATIVE SEARCH
+ILLUSTRATIVE SEARCH
 
-“Find engineers open to startups, with TypeScript experience and availability within 30 days.”
+“TypeScript engineers open to startups, available in 30 days.”
 
 Skills: TypeScript Availability: 30 days
 
-Candidate A · Matches requirements
+Candidate A Matches criteria
 
-Candidate B · Matches requirements
+Candidate B Matches criteria
 
 Send invitations to selected candidates
-
-Reports lower a profile’s rank for that recruiter.
 
 ## 7. Profiles grow as new information is needed
 
@@ -194,65 +194,57 @@ The goal is to surface genuine, relevant candidates.
 
 Repeated reports across recruiters can inform credibility after review.
 
-## 9. A candidate network grows into a hiring network
+## 9. Both sides strengthen the hiring network
 
-Hands-free applications deliver value before employers join.
+Each candidate can receive value from external applications and direct invitations.
 
-Acquire candidates
+More candidates
 
-Automate their existing job search
+A larger pool of profiles makes precise employer searches useful.
 
-Grow the profile pool
+More employers
 
-More current candidate data
+More direct opportunities give candidates a reason to join and stay current.
 
-Attract employers
+Network effect
 
-Find matching talent and send invites
+Over time, more direct hiring can reduce the need for applications.
 
-Direct opportunities
+## 10. Recruitment is a global market
 
-Less dependence on external applications
+A substantial industry already pays to find and place talent.
 
-Proposed network effect
+€81B
 
-## 10. A bottom-up employer market scenario
+Global direct recruitment agency revenue
 
-Illustrative US employer revenue opportunity at an assumed $100 per month.
+Industry spending context, not Profily’s addressable revenue.
 
-$7.2B TAM ceiling
+2.5M
 
-6M US employer firms × $1,200/year
+People placed through direct recruitment agencies
 
-$360M SAM scenario
+Initial focus: founders hiring technical talent across markets.
 
-5% of firms (300k) × $1,200/year
+*Source: World Employment Confederation, Industry Impact Report 2026, figures 1 and 11 (calendar year 2024).*
 
-$1.2M SOM target 1,000 paying employers × $1,200/year
+## 11. One profile for applications and recruiter search
 
-Illustrative assumptions, not a forecast. Candidate subscription revenue excluded. Blocks schematic.
+Existing tools address parts of the hiring process.
 
-*Source: US Census 2025 ABS (reference year 2024, released Dec 2026); price and reach are assumptions.*
+Alternative What it is known for
 
-## 11. Two hiring markets are converging
+Tsenta / Simplify Automating or assisting job applications
 
-Profily proposes one profile for external job applications and direct candidate discovery.
+LinkedIn / Wellfound Recruiter search and candidate outreach
 
-ALTERNATIVE ESTABLISHED STRENGTH PROFILY APPROACH
+Fika Jobs Reusable profiles and AI interviews
 
-Tsenta / Simplify Candidate application automation Reusable candidate data powers employer search
+Profily Apply and hire from the same profile
 
-LinkedIn / Wellfound AI sourcing, filters and employer outreach
+Shared eligibility filters connect both workflows.
 
-Candidate-side automation feeds the same search
-
-Fika Jobs Persistent profiles and AI interviews
-
-Structured eligibility filters plus external applications
-
-Competitive advantage depends on better matches and repeat employer usage.
-
-*Sources: Tsenta pricing and AI Disclosure; LinkedIn Recruiter AI Search; Wellfound Reach; TechCrunch, June 2026.*
+*Sources: Tsenta AI Disclosure; Simplify Copilot; LinkedIn Recruiter; Wellfound Reach; TechCrunch (Fika Jobs), June 2026.*
 
 ## 12. Two subscriptions, one free profile
 
@@ -264,7 +256,7 @@ Candidate subscription
 
 Monthly automatic application allowances.
 
-Optional introductory offers.
+Optional early application offers.
 
 Employer subscription
 
@@ -272,29 +264,29 @@ Monthly access to candidate filters, shortlists and invitations.
 
 Early design partner discounts.
 
-Proposed pricing: validate willingness to pay before committing to tiers.
+## 13. Acquire candidates and founders in parallel
 
-## 13. Start with founders who hire directly
+Start with technical hiring in lean teams.
 
-Initial target: lean technical teams that need talent without a dedicated HR function.
+Candidate acquisition
 
-Build candidate supply
+Hands-free applications
 
-Career communities, referrals and university partnerships
+Career communities, referrals and university partnerships.
 
-Find pilot founders
+Founder acquisition
 
-Target 5–10 founders with active technical vacancies
+Active hiring opportunities
 
-Expand by role
+Founder communities, direct outreach and early partner discounts.
 
-Repeat with adjacent roles and geographies once matches prove useful
+More relevant matches
 
-Candidate utility comes first; employer demand grows with relevant profiles.
+Real jobs attract candidates; profiles attract employers.
 
 ## 14. Measure outcomes that matter to both sides
 
-Proposed commercial milestones for the first focused hiring cohort.
+Measures of candidate value, recruiter adoption and operating cost.
 
 CANDIDATE OUTCOMES
 
@@ -308,29 +300,25 @@ Time to a relevant shortlist
 
 Track fit, invitation response and repeat employer use.
 
-5–10 design partners
+Paid employer adoption
 
-Proposed pilot target, not current customers.
+Track subscription conversion and retention.
 
 Cost per confirmed application
 
 Measure variable cost and employer willingness to pay.
 
-## 15. Funding builds the application-free hiring network
+## 15. Investment builds the application-free hiring network
 
-Pre-seed financing: proposed uses and outcomes.
+Pre-seed priorities
 
-USE OF FUNDS WHAT EACH INVESTMENT ENABLES
+Cloud infrastructure Run application automation, candidate matching and mail services.
 
-Cloud infrastructure Run reliable application agents and matching
+Hiring and salaries Develop the product and support early customers.
 
-Hiring and salaries Build the product and support early users
+Promotions Acquire candidates and attract hiring teams.
 
-Promotions and acquisition Grow the initial candidate network
-
-Partnerships and discounts Recruit founder design partners
-
-Round amount and runway: pending founder confirmation. Rituraj Basak / Profily
+Partnerships and early discounts Bring founders and hiring partners onto the platform.
 
 ## 16. Established platforms show the scale of hiring
 
@@ -349,25 +337,3 @@ $140B Recruit Holdings market capitalization
 Dec 25, 2026. Parent company includes staffing and other businesses.
 
 *Sources: Microsoft FY2026 Annual Report; Recruit FY2025 results; PitchBook, Dec 25 2026.*
-
-## 17. Application economics need measurable costs
-
-Illustrative employer revenue sensitivity: 1,000 paying employers.
-
-ANNUAL SUBSCRIPTION REVENUE
-
-$50/mo $0.6M
-
-$100/mo $1.2M
-
-$150/mo $1.8M
-
-Cost drivers
-
-Browser compute, AI usage, storage and support.
-
-Measure
-
-Cost of each confirmed application, retention and gross margin.
-
-Illustrative sensitivity only. No observed pricing, margin or retention claimed.
