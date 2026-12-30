@@ -18,4 +18,4 @@ The local build also exports Markdown transcripts and the exact rendered workflo
 
 ## Overleaf collaboration
 
-Download [profily-overleaf.zip](overleaf/profily-overleaf.zip), then upload it as a new Overleaf project. Set the compiler to XeLaTeX and select either root document (`investor.tex` or `master.tex`). See [OVERLEAF.md](OVERLEAF.md). The source-only package includes the shared slides, theme and bundled Lato fonts (with OFL license), without internal research or build artifacts. Regenerate it with `python3 scripts/package_overleaf.py` after changes.
+Download [profily-overleaf.zip](overleaf/profily-overleaf.zip), then upload it as a new Overleaf project. Set the compiler to XeLaTeX and select either root document (`investor.tex` or `master.tex`). See [OVERLEAF.md](OVERLEAF.md). The source-only package includes the shared slides, theme and bundled Lato fonts (with OFL license), without internal research or build artifacts. Regenerate it with `python3 scripts/package_overleaf.py` after changes; `bash scripts/build.sh` and the `Profily pitch PDFs` workflow also package and compile-verify `build/profily-overleaf.zip`.

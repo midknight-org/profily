@@ -9,4 +9,4 @@ Both entry points reuse the same `slides/*.tex` and `theme/theme.tex`. Edit a sh
 
 The ZIP includes only presentation source, its fonts and this guide. Research, private decisions, issue references, rendered PDFs and build files stay in the repository. Do not upload the entire repository ZIP.
  
-Repository maintainers: regenerate the source ZIP using `python3 scripts/package_overleaf.py` after editing. For final repository PDF and Markdown snapshots, use the separate `bash scripts/build.sh` workflow.
+Repository maintainers: regenerate the source ZIP using `python3 scripts/package_overleaf.py` after editing. Running `bash scripts/build.sh` (and the `Profily pitch PDFs` GitHub Actions workflow) also generates and compile-verifies `build/profily-overleaf.zip` cleanly from an extracted archive root.
