@@ -24,7 +24,7 @@ Qualified candidates disappear in crowded applicant pools, while specialist role
 
 Job seekers
 
-Repeated forms and resumes take time away from interview preparation.
+Repeated forms, resumes and uncertainty take time away from interview preparation.
 
 Recruiters
 
@@ -70,13 +70,13 @@ General-purpose browser agents tailor resumes and submit applications at scale.
 
 Apparent fit becomes common
 
-Job-description keywords can hide gaps in skills, experience or genuine interest.
+Even truthful tailored resumes can converge on the same keywords, masking differences in fit.
 
 Screening becomes an arms race
 
 More automated screening can still miss qualified people. Employers need better signals.
 
-*Source: Greenhouse, The Hire Standard, April 2026. Applications per recruiter increased over 411% since 2022. AI is not the only cause.*
+*Source: Greenhouse, The Hire Standard, April 2026. Applications per recruiter increased over 411% since 2022. Growth is not attributable to AI alone.*
 
 ## 4. One profile powers both sides
 
@@ -84,13 +84,13 @@ AI organizes candidate context into searchable facts that both workflows can use
 
 Candidate context
 
-Share professional details once
+Enter professional context once
 
 Profile agent
 
 Organizes facts and asks for missing details
 
-Shared profile
+Searchable profile
 
 Skills and projects
 
@@ -104,11 +104,11 @@ Credibility signals
 
 Application agent
 
-Find jobs, filter eligible candidates, apply
+Discover jobs, match eligible profiles, apply
 
 Recruiter search
 
-Filter with AI or manually, invite matches
+Use shared filters, select and invite candidates
 
 One profile replaces repeated forms and resume parsing for matching.
 
@@ -116,7 +116,85 @@ One profile replaces repeated forms and resume parsing for matching.
 
 ![Shared matching workflow rendered from LaTeX](master-workflow.png)
 
-## 5. Your job search runs in the background
+## 5. Profily is designed for the AI hiring transition
+
+As AI applications multiply, employers may shift to direct candidate discovery.
+
+CANDIDATE OPPORTUNITY
+
+Automate applications
+
+Save candidates time and build reusable profiles, even before employers join.
+
+EMPLOYER OPPORTUNITY
+
+Discover suitable talent
+
+Employers may pay to bypass application screening and find genuinely suitable, interested candidates.
+
+One candidate network serves both markets
+
+*Commercial thesis, not a forecast of adoption or willingness to pay.*
+
+## 6. The world already spends billions finding talent
+
+Recruitment services and established hiring platforms demonstrate spending at global scale.
+
+€81B
+
+Global direct recruitment agency revenue
+
+2024 annual revenue from placing talent.
+
+$9.67B
+
+Recruit HR Technology
+
+Revenue, FY ended Mar 2026
+
+$19.82B LinkedIn
+
+Total FY2026 revenue
+
+$138B
+
+Recruit Holdings market cap, Dec 2026 snapshot
+
+$2.5–3.4B
+
+2025 global recruitment software estimates
+
+Category spending, company revenue and valuation are distinct from Profily’s addressable market.
+
+*Sources: WEC Industry Impact Report 2026, Fig. 11 (2024); Recruit FY2025 results (Mar 2026); Microsoft FY2026; PitchBook (accessed Dec 30, 2026); IMARC and Fortune*
+
+*Business Insights (2025).*
+
+## 7. Start with technical hiring in lean teams
+
+Founder-led hiring is a focused entry point into a global market.
+
+ACTIVE HIRING MARKETPLACE 27k+
+
+Startups hiring on Wellfound
+
+Observable hiring activity on a competing platform.
+
+REGIONAL DEMAND 250k+
+
+DPIIT-recognized Indian startups (cumulative, Oct 2026) 57.5% EU ICT-hiring enterprises reported difficulty filling roles
+
+PRICING BENCHMARK $499/mo
+
+Wellfound Recruit Pro / seat
+
+27k teams × $499 × 12 = $162M/year (illustrative)
+
+Illustrative spend at one incumbent-priced seat per team for a full year. Not actual spend, Profily TAM or revenue.
+
+*Sources: Wellfound homepage and Recruit Pro pricing (Dec 2026); India PIB (Oct 2026 snapshot); Eurostat (2023 ICT hiring).*
+
+## 8. Your job search runs in the background
 
 The agent continuously discovers jobs and checks eligibility and preferences before applying.
 
@@ -142,7 +220,7 @@ Tailor truthful resumes and submit
 
 Track
 
-Record replies and status
+Log submissions and replies
 
 5
 
@@ -152,9 +230,9 @@ Surface interviews and next steps
 
 Focus on interviews, not applications.
 
-Routine confirmations stay in the history. Direct discovery can reduce reliance on referrals.
+Routine confirmations stay in the history. Spend less time searching and worrying about applications.
 
-## 6. Founders can hire directly without HR
+## 9. Founders can hire directly without HR
 
 Search and invite selected candidates, even before advertising a vacancy.
 
@@ -176,15 +254,15 @@ Required: TypeScript, work eligibility
 
 Preferred: startup interest, 30-day availability
 
-Candidate A Matches required criteria
+Candidate A 3 yrs, available now
 
-Candidate B Matches required criteria
+Candidate B 2 yrs, available in 30d
 
 Send invitations to selected candidates
 
 *Illustrative search, not a live product screenshot.*
 
-## 7. Profiles improve as new information is needed
+## 10. Profiles improve as new information is needed
 
 A comprehensive profile captures details a one-page resume cannot and grows as needed.
 
@@ -202,7 +280,7 @@ New facts become reusable search filters
 
 Future applications benefit from an increasingly complete profile.
 
-## 8. Find genuine candidates, beyond polished resumes
+## 11. Find genuine candidates, beyond polished resumes
 
 Search structured claims and assess credibility without relying on resume keywords.
 
@@ -230,95 +308,25 @@ Cross-recruiter signals can inform credibility after review.
 
 *Planned verification capability and recruiter feedback model.*
 
-## 9. Profily is designed for the AI hiring transition
+## 12. Competition spans both sides of hiring
 
-Candidate automation builds a network that employers can use as AI application volume grows.
+The proposed differentiator: shared candidate data for applications and direct hiring.
 
-CANDIDATE OPPORTUNITY
+EXISTING ALTERNATIVE CURRENT PRODUCT FOCUS
 
-Automate applications
+Tsenta / Simplify Tailored resumes and application automation
 
-Save candidates time and build reusable profiles, even before employers join.
+LinkedIn / Wellfound AI sourcing, advanced filters and employer outreach
 
-EMPLOYER OPPORTUNITY
+Fika Jobs Reusable video profiles and AI interviews ($4M pre-seed)
 
-Discover suitable talent
+Profily One shared, adaptive candidate profile
 
-Pay to find suitable candidates through actual requirements, not application volume.
+Automated external applications and direct structured hiring.
 
-One candidate network serves both markets
+Indeed tested automatic application submission in 2026, then paused that mode after feedback.
 
-*Commercial thesis, not a forecast of adoption or willingness to pay.*
-
-## 10. The world already spends billions finding talent
-
-Recruitment services and established hiring platforms demonstrate spending at global scale.
-
-€81B
-
-Global direct recruitment agency revenue
-
-2024 annual revenue from placing talent.
-
-$9.67B
-
-Recruit HR Technology
-
-Revenue, FY ended Mar 2026
-
-$19.82B LinkedIn
-
-Total FY2026 revenue
-
-$140B
-
-Recruit Holdings market cap, approx. Dec 2026
-
-$2.5–3.4B
-
-2025 global recruitment software estimates
-
-Category spending, company revenue and valuation are distinct from Profily’s addressable market.
-
-*Sources: WEC Industry Impact Report 2026, Fig. 11 (2024); Recruit FY2025 results (Mar 2026); Microsoft FY2026; PitchBook (Dec 25, 2026); IMARC and Fortune Business*
-
-*Insights (2025).*
-
-## 11. Technical hiring is a focused entry market
-
-Start with actively hiring founders, then expand by role and geography.
-
-INDIA STARTUP ECOSYSTEM 207k+
-
-DPIIT-recognized startups
-
-Cumulative count, not all active employers.
-
-EU TECH RECRUITMENT 57.5%
-
-Of enterprises seeking ICT specialists had difficulty filling vacancies
-
-Reachable market: active hiring teams × validated annual subscription value.
-
-*Sources: India Press Information Bureau, 2026 (as of Dec 31, 2025); Eurostat, ICT specialists, 2023 recruitment data.*
-
-## 12. Existing tools solve different parts of hiring
-
-Profily connects the two workflows through one reusable candidate profile.
-
-Alternative What it is known for
-
-Tsenta / Simplify Automating or assisting job applications
-
-LinkedIn / Wellfound Recruiter search and candidate outreach
-
-Fika Jobs Video profiles, AI interviews; $4M pre-seed (2026)
-
-Profily Apply and hire from the same profile
-
-Shared filters and candidate context support both products.
-
-*Sources: Tsenta AI Disclosure; Simplify Copilot; LinkedIn Recruiter; Wellfound Reach; TechCrunch (Fika Jobs), June 2026.*
+*Sources: Tsenta pricing; Simplify Copilot; LinkedIn Recruiter; Wellfound; Fika Jobs (TechCrunch, June 2026); Indeed (Aug 2026 update).*
 
 ## 13. Both sides strengthen the hiring network
 
@@ -404,29 +412,31 @@ More relevant matches
 
 Real vacancies attract candidates. Profiles attract employers.
 
-## 17. Measure outcomes that matter to both sides
+## 17. Prove value before scaling
 
-Pilot with active technical vacancies before expanding to adjacent markets.
+Start with three recruiter design-partner pilots in technical hiring.
 
-CANDIDATE OUTCOMES
+CANDIDATE PILOT EMPLOYER PILOT
 
-Time returned to candidates
+Time saved
 
-Track application time saved and interviews per eligible submission.
+Compare time spent per application with the manual baseline.
 
-EMPLOYER OUTCOMES
+Time to shortlist
 
-Time to a relevant shortlist
+Compare time to a relevant shortlist with existing recruitment tools.
 
-Track qualified shortlists, invite responses and repeat use.
+Eligible applications
 
-Cost per confirmed application
+Measure interviews per submission, completion cost and repeat usage.
 
-Include failed attempts; track candidate retention and subscription margins.
+Paying employer retention
 
-Paid employer adoption
+Measure shortlist quality, invitation responses, paid conversion and repeat hiring.
 
-Track paid conversion, repeat hiring and employer retention.
+Expand only when matching quality and recurring use justify it.
+
+*Planned pilot objectives, not achieved results.*
 
 ## 18. Investment builds the application-free hiring network
 

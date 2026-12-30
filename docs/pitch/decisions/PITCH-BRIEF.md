@@ -63,3 +63,8 @@ Keep a single master deck, with no arbitrary slide limit. Lead with eliminating 
 
 ## Final submission revision (2026-12-30)
 Retain 18 slides, rearrange the shared profile and both product paths immediately after the problem and why-now evidence. Explain the adaptive profile and credibility before the strategic transition, then the market, alternatives, network, defensibility, revenue, acquisition, measurement and capital priorities. Use the updated 2026 Greenhouse funnel and 5.1× recruiter workload benchmark; retain large-scale evidence on recruitment services, HR tech, LinkedIn and the Recruit parent valuation as clearly separate measures. Founder name and biography stay outside the main deck per preference; supply actual credentials separately if a specific investor requires them. Keep the one business model slide and avoid invented traction, funding ask or subscription pricing. Investor-facing deck contains the proposed product vision, not a claim of a live hiring platform.
+
+
+## Final evidence and order refinement (2026-12-30)
+Keep the 18-slide master. After the shared-profile overview, present the AI commercial transition and global/category and entry-market evidence (slides 5–7), then the detailed candidate and employer workflows. Use the Wellfound active-hiring count and listed recruiter-seat price only as an illustrative comparator, not measured TAM, actual spend, Profily pricing or a revenue forecast. The first three recruiter design-partner pilots are a planned objective consistent with issue #7, not traction. Founder details and an unvalidated funding amount remain outside the deck. Infrastructure and workload costing remain in issues #9 and #30; no implementation decisions changed.
+

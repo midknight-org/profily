@@ -12,13 +12,14 @@
 \draw[Line] (400,273)--(890,273);
 \txt{400}{284}{490}{16}{Muted}{\mdseries}{Required: TypeScript, work eligibility}
 \txt{400}{311}{490}{16}{Muted}{\mdseries}{Preferred: startup interest, 30-day availability}
-\foreach \y/\name in {362/{Candidate A},406/{Candidate B}}{
+\foreach \y/\name/\detail in {362/{Candidate A}/{3 yrs, available now},406/{Candidate B}/{2 yrs, available in 30d}}{
  \fill[Bg,rounded corners=7bp] (400,\y-17) rectangle (890,\y+17);
  \draw[Green,rounded corners=2bp,line width=1.1bp] (414,\y-8) rectangle (430,\y+8);
  \draw[Green,line width=1.5bp,line cap=round,line join=round] (417,\y)--(421,\y+4)--(427,\y-4);
  \node[anchor=west,inner sep=0pt,font=\fontsize{17bp}{21bp}\selectfont\bfseries,text=Ink] at (444,\y) {\name};
- \node[anchor=east,inner sep=0pt,font=\fontsize{16bp}{20bp}\selectfont,text=Muted] at (874,\y) {Matches required criteria};
+ \node[anchor=east,inner sep=0pt,font=\fontsize{16bp}{20bp}\selectfont,text=Muted] at (874,\y) {\detail};
 }
 \fill[Green,rounded corners=7bp] (400,438) rectangle (890,469);
 \node[font=\fontsize{17bp}{21bp}\selectfont\bfseries,text=Bg] at (645,453.5) {Send invitations to selected candidates};
 \end{pitchslide}
+
