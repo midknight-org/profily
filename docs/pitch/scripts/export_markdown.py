@@ -48,7 +48,7 @@ def export(pdf, output):
             rows.extend([value, ""])
         for value in footnotes:
             rows.extend([f"*{value}*", ""])
-        if title == "One profile, two ways to get hired":
+        if title == "One profile powers both sides":
             found += 1
             image = output.with_name(output.stem + "-workflow.png")
             page.get_pixmap(matrix=fitz.Matrix(1.25, 1.25), alpha=False).save(image)

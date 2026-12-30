@@ -1,15 +1,12 @@
-\begin{pitchslide}{From automation to application-free hiring}{Candidate utility comes first, then the employer network becomes more valuable.}{}
-\panel{48.0}{166}{277.3333333333333}{260}{Surface}
-\txt{68.0}{185}{237.33333333333331}{13}{Gold}{\bfseries}{1 / ACQUIRE}
-\txt{68.0}{217}{237.33333333333331}{27}{Ink}{\bfseries}{Apply for users}
-\txt{68.0}{293}{237.33333333333331}{19}{Muted}{\mdseries}{Give candidates value across supported career sites even before employers join.}
-\panel{341.3333333333333}{166}{277.3333333333333}{260}{Surface}
-\txt{361.3333333333333}{185}{237.33333333333331}{13}{Gold}{\bfseries}{2 / ACTIVATE}
-\txt{361.3333333333333}{217}{237.33333333333331}{27}{Ink}{\bfseries}{Search profiles}
-\txt{361.3333333333333}{293}{237.33333333333331}{19}{Muted}{\mdseries}{Recruiters filter candidates by detailed requirements and explicit interest.}
-\panel{634.6666666666666}{166}{277.3333333333333}{260}{Surface}
-\txt{654.6666666666666}{185}{237.33333333333331}{13}{Gold}{\bfseries}{3 / TRANSITION}
-\txt{654.6666666666666}{217}{237.33333333333331}{27}{Ink}{\bfseries}{Direct invitations}
-\txt{654.6666666666666}{293}{237.33333333333331}{19}{Muted}{\mdseries}{Aligned employers contact candidates directly, reducing dependence on external forms.}
-\txt{48}{445}{864}{18}{Gold}{\bfseries}{Long-term revenue should reward matches, not application volume.}
+\begin{pitchslide}{A candidate network grows into a hiring network}{Hands-free applications deliver value before employers join.}{}
+
+\node[flowbox,text width=238bp,minimum height=103bp] (a) at (190,227) {\flowtitlegold{Acquire candidates}\\[6bp]\flowbody{Automate their existing job search}};
+\node[flowbox,text width=238bp,minimum height=103bp] (b) at (770,227) {\flowtitle{Grow the profile pool}\\[6bp]\flowbody{More current candidate data}};
+\node[flowbox,text width=238bp,minimum height=103bp] (c) at (770,397) {\flowtitle{Attract employers}\\[6bp]\flowbody{Find matching talent and send invites}};
+\node[flowbox,text width=238bp,minimum height=103bp] (d) at (190,397) {\flowtitlegold{Direct opportunities}\\[6bp]\flowbody{Less dependence on external applications}};
+\draw[flowarrow,Gold] (a.east)--(b.west);
+\draw[flowarrow,Gold] (b.south)--(c.north);
+\draw[flowarrow,Green] (c.west)--(d.east);
+\draw[flowarrow,Green] (d.north)--(a.south);
+\ctxt{480}{284}{190}{20}{Green}{\bfseries}{Proposed network effect}
 \end{pitchslide}

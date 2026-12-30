@@ -1,25 +1,13 @@
-\begin{pitchslide}{One profile, two ways to get hired}{The proposed matching workflow connects job seekers and employers through the same filters.}{}
-% Candidate input and profile agent.
-\panel{104}{158}{344}{79}{Surface}
-\txt{124}{170}{304}{22}{Ink}{\bfseries}{Candidate shares context}
-\txt{124}{201}{304}{16}{Muted}{\mdseries}{Skills, experience and preferences}
-\panel{512}{158}{344}{79}{Surface}
-\txt{532}{170}{304}{22}{Ink}{\bfseries}{AI organizes the profile}
-\txt{532}{201}{304}{16}{Muted}{\mdseries}{Confirms missing facts with the user}
-\draw[->,>=stealth,Muted,line width=1.7bp] (451,197)--(509,197);
-\draw[->,>=stealth,Gold,line width=1.8bp] (684,240)--(684,252);
-% Shared layer.
-\draw[fill=Surface,draw=Gold,line width=1.3bp,rounded corners=14bp] (202,253) rectangle (758,329);
-\txt{222}{264}{516}{23}{Gold}{\bfseries}{Shared candidate data and filters}
-\txt{222}{297}{516}{17}{Ink}{\mdseries}{One searchable profile, with access based on consent}
-% Two matching paths, each using the same layer.
-\draw[->,>=stealth,Muted,line width=1.7bp] (350,332)--(350,346)--(259,346)--(259,363);
-\draw[->,>=stealth,Muted,line width=1.7bp] (610,332)--(610,346)--(701,346)--(701,363);
-\panel{48}{364}{422}{105}{Surface}
-\panel{490}{364}{422}{105}{Surface}
-\txt{68}{376}{382}{23}{Ink}{\bfseries}{Job application agent}
-\txt{68}{411}{382}{17}{Muted}{\mdseries}{Checks job listings against the filters. Applies to eligible jobs and sends updates.}
-\txt{510}{376}{382}{23}{Ink}{\bfseries}{Recruiter searches candidates}
-\txt{510}{411}{382}{17}{Muted}{\mdseries}{Filters by role requirements, then directly invites aligned, interested people.}
-\txt{48}{484}{864}{17}{Green}{\bfseries}{Every reusable profile helps build a hiring network beyond traditional applications.}
+\begin{pitchslide}{One profile powers both sides}{Proposed product workflow: one shared set of candidate data and filters.}{}
+
+% Native TikZ named nodes, equal widths and orthogonal connectors.
+\node[flowbox,text width=245bp,minimum height=70bp] (candidate) at (203,197) {\flowtitle{Candidate context}\\[5bp]\flowbody{Experience, skills, preferences}};
+\node[flowbox,text width=245bp,minimum height=70bp] (agent) at (757,197) {\flowtitle{Profile agent}\\[5bp]\flowbody{Organizes facts; asks for gaps}};
+\draw[flowarrow] (candidate.east)--(agent.west);
+\node[flowbox,draw=Gold,line width=1.3bp,text width=426bp,minimum height=76bp] (db) at (480,296) {\flowtitlegold{Shared candidate data and filters}\\[5bp]\flowbody{Searchable facts, eligibility and availability}};
+\draw[flowarrow,Gold] (agent.south) -- ++(0,13) -| (db.north);
+\node[flowbox,text width=365bp,minimum height=89bp] (apply) at (259,425) {\flowtitle{Job application agent}\\[5bp]\flowbody{Find jobs, match eligible candidates, apply and track next steps}};
+\node[flowbox,text width=365bp,minimum height=89bp] (hire) at (701,425) {\flowtitle{Recruiter dashboard}\\[5bp]\flowbody{Set filters (manual or AI), select candidates and send invitations}};
+\draw[flowarrow] (db.south) -- ++(0,13) -| (apply.north);
+\draw[flowarrow] (db.south) -- ++(0,13) -| (hire.north);
 \end{pitchslide}

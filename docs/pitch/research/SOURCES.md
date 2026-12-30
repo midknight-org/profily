@@ -28,9 +28,12 @@ Do not add incumbent revenues, market caps, total staffing spend or hires to TAM
 - RMFG $4.5M pre-seed, Dec 2025, publicly redacted 18 slides; concrete customer/production outcomes. https://www.businessinsider.com/rmfg-texas-ai-manufacturing-startup-pitch-deck-2025-12
 - Dalet Labs $7M pre-seed late 2025, reported Oct 2026; five-page presentation, founder expertise plus technology shift. https://www.businessinsider.com/dalet-labs-raises-preseed-millions-shopping-app-scene-pitch-deck-2026-10
 - Fika Jobs funded June 2026, but no public deck verified (above). Other publicly posted 2026 pre-seed decks with unverified funding outcomes were excluded. These are press-reported examples, not a comprehensive slide-by-slide statistical sample.
-- Practical structure: cover, problem, why now, shared solution early; show candidate journey and founder filter before market. One business model slide. Master adds product evidence, TAM/SAM/SOM, risks, economics and milestones. No invented outcomes. One main claim and at most 2–3 supporting peer elements per slide; evidence qualifier on same slide. Short deck 12 slides, detailed deck 26 including two appendices.
+- Practical structure: cover, problem, why now, shared solution early; show candidate journey and founder filter before market. One business model slide. Master adds the profile feedback and network effects, TAM/SAM/SOM, economics and milestones. No invented outcomes. One main claim and at most 2–3 supporting peer elements per slide; evidence qualifier on same slide. Short deck 12 slides, detailed deck 17 including two appendices.
 
 ## Repository sources and scope
 - docs/PRD.md, docs/PRODUCT-STRATEGY.md, docs/PRODUCT-AUDIT.md, docs/JOB-FEED-AUTOMATION-DECISION.md, docs/ADR-2026-11-03-OUTREACH-FIRST-LAUNCH.md, issues #5 #7 #9 #10 #12 #13 #20 #22 #23 #24 #28 #29.
 - Existing current public scope is personalized one-to-one Gmail-connected outreach, Free only; separate Google auth and gmail.send. Hiring marketplace and auto-apply deferred. #24 controlled portal tests, #28 controlled packaged browser checks, not production acceptance. No application code or release decisions changed by investor materials.
 - Founder anecdote, candidate preferences and proposed long-term positioning from conversation summarized in issue #32.
+
+- LinkedIn Recruiter candidate sourcing: https://business.linkedin.com/hire/candidate-sourcing ; AI-assisted search: https://www.linkedin.com/help/recruiter/answer/a1673615 .
+- Dropbox DocSend pitch deck research: https://www.dropbox.com/resources/docsend-pitch-deck-research . Concise flow for initial outreach and longer narrative for follow-up; no inference that slide count guarantees funding.

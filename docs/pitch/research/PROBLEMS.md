@@ -11,3 +11,5 @@ AI: 45 lower application costs increase noise; 46 browser agents commoditize aut
 Data/trust: 53 unstructured resumes; 54 no common reusable schema; 55 emerging application questions; 56 inconsistent portal data; 57 claims vs verification; 58 credentials difficult to verify; 59 duplicate identity; 60 portal changes; 61 missing information cannot be safely inferred; 62 human-only actions/consent; 63 privacy/unauthorized access; 64 unfair ranking.
 
 Sources: prior conversation; docs/PRD.md, docs/PRODUCT-AUDIT.md, docs/PRODUCT-STRATEGY.md, issues #24 and #29. Some items are hypothesized emerging market or product design problems, not all are independently quantified. Consolidate for pitch into candidate time, screening overload/under-supply, founder-led hiring, AI, data and trust.
+
+Additional approved emphasis: 65 repeated screening of an inaccurate candidate profile by the same recruiter; 66 cost of resume scanning and ATS-based job matching when structured eligibility filters could replace that matching step; 67 job seekers distracted by routine confirmations instead of actionable next steps. These refine the preceding inventory rather than remove any problem.

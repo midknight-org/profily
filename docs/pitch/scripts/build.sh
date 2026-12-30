@@ -11,7 +11,7 @@ for deck in master investor; do
     done
   fi
 done
-"${PYTHON:-python3}" scripts/validate.py build/master.pdf 26 build/investor.pdf 12
+"${PYTHON:-python3}" scripts/validate.py build/master.pdf 17 build/investor.pdf 12
 for deck in master investor; do
   "${PYTHON:-python3}" scripts/export_markdown.py "build/$deck.pdf" "build/$deck.md"
 done

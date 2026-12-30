@@ -1,15 +1,15 @@
-\begin{pitchslide}{Measure cost before scaling applications}{A completed application is the unit of service, but every attempt incurs cost.}{}
-\panel{48.0}{166}{277.3333333333333}{260}{Surface}
-\txt{68.0}{185}{237.33333333333331}{13}{Gold}{\bfseries}{DIRECT COST}
-\txt{68.0}{217}{237.33333333333331}{27}{Ink}{\bfseries}{All attempts}
-\txt{68.0}{293}{237.33333333333331}{19}{Muted}{\mdseries}{Model tokens, browser minutes, provider requests, storage, retries and support.}
-\panel{341.3333333333333}{166}{277.3333333333333}{260}{Surface}
-\txt{361.3333333333333}{185}{237.33333333333331}{13}{Gold}{\bfseries}{UNIT MARGIN}
-\txt{361.3333333333333}{217}{237.33333333333331}{27}{Ink}{\bfseries}{Price less cost}
-\txt{361.3333333333333}{293}{237.33333333333331}{19}{Muted}{\mdseries}{Subscription revenue minus variable cost across confirmed and failed attempts.}
-\panel{634.6666666666666}{166}{277.3333333333333}{260}{Surface}
-\txt{654.6666666666666}{185}{237.33333333333331}{13}{Gold}{\bfseries}{ACQUISITION}
-\txt{654.6666666666666}{217}{237.33333333333331}{27}{Ink}{\bfseries}{Retention}
-\txt{654.6666666666666}{293}{237.33333333333331}{19}{Muted}{\mdseries}{Candidate job-search churn and employer repeat usage determine lifetime value.}
-\txt{48}{445}{864}{18}{Gold}{\bfseries}{No observed gross margin, CAC, LTV or price finalized yet.}
+\begin{pitchslide}{Application economics need measurable costs}{Illustrative employer revenue sensitivity: 1,000 paying employers.}{}
+
+\txt{48}{170}{420}{20}{Gold}{\bfseries}{ANNUAL SUBSCRIPTION REVENUE}
+\foreach \y/\w/\price/\rev in {218/115/{\$50/mo}/{\$0.6M},285/230/{\$100/mo}/{\$1.2M},352/345/{\$150/mo}/{\$1.8M}}{
+ \txt{48}{\y}{130}{18}{Muted}{\mdseries}{\price}
+ \fill[Violet,rounded corners=4bp] (165,\y+2) rectangle ({165+\w},\y+23);
+ \txt{\w+180}{\y}{115}{18}{Ink}{\bfseries}{\rev}
+}
+\draw[Line] (635,165)--(635,423);
+\txt{660}{172}{251}{21}{Gold}{\bfseries}{Cost drivers}
+\txt{660}{215}{251}{18}{Muted}{\mdseries}{Browser compute, AI usage, storage and support.}
+\txt{660}{304}{251}{21}{Gold}{\bfseries}{Measure}
+\txt{660}{345}{251}{18}{Muted}{\mdseries}{Cost of each confirmed application, retention and gross margin.}
+\txt{48}{466}{864}{17}{Muted}{\mdseries}{Illustrative sensitivity only. No observed pricing, margin or retention claimed.}
 \end{pitchslide}

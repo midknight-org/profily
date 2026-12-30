@@ -3,6 +3,7 @@
 \usepackage{fontspec}
 \setmainfont{Lato}
 \usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
 \usepackage{hyperref}
 \hypersetup{hidelinks}
 \pagestyle{empty}
@@ -16,8 +17,14 @@
 \definecolor{Gold}{HTML}{FFCA7B}
 \definecolor{Green}{HTML}{39D58A}
 \definecolor{Violet}{HTML}{A78BFA}
-\newcommand{\txt}[7]{\node[anchor=north west,inner sep=0pt,outer sep=0pt,text width=#3bp,align=left,text=#5,font=\fontsize{#4bp}{\dimexpr #4bp*6/5\relax}\selectfont#6] at (#1,#2) {#7};}
+\newcommand{\txt}[7]{\node[anchor=north west,inner sep=0pt,outer sep=0pt,text width=#3bp,align=left,text=#5,font=\fontsize{#4bp}{\dimexpr #4bp*6/5\relax}\selectfont#6] at ({#1},{#2}) {#7};}
 \newcommand{\panel}[5]{\draw[fill=#5,draw=Line,line width=.8bp,rounded corners=14bp] (#1,#2) rectangle ({#1+#3},{#2+#4});}
+
+\newcommand{\ctxt}[7]{\node[anchor=north,inner sep=0pt,outer sep=0pt,text width=#3bp,align=center,text=#5,font=\fontsize{#4bp}{\dimexpr #4bp*6/5\relax}\selectfont#6] at ({#1},{#2}) {#7};}
+\tikzset{flowbox/.style={fill=Surface,draw=Line,line width=.9bp,rounded corners=12bp,align=center,inner sep=12bp,outer sep=2bp,text=Ink,font=\fontsize{17bp}{21bp}\selectfont},flowarrow/.style={-{Stealth[length=7bp,width=6bp]},draw=Muted,line width=1.5bp,rounded corners=5bp}}
+\newcommand{\flowtitle}[1]{{\color{Ink}\bfseries\fontsize{22bp}{25bp}\selectfont #1}}
+\newcommand{\flowtitlegold}[1]{{\color{Gold}\bfseries\fontsize{22bp}{25bp}\selectfont #1}}
+\newcommand{\flowbody}[1]{{\color{Muted}\mdseries\fontsize{17bp}{21bp}\selectfont #1}}
 \newcounter{slide}
 \newenvironment{pitchslide}[3]{\clearpage\stepcounter{slide}\noindent\begin{tikzpicture}[remember picture,overlay,x=1bp,y=-1bp]
 \begin{scope}[shift={(current page.north west)}]

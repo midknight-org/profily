@@ -6,274 +6,276 @@ Generated from the compiled LaTeX source. The PDF remains the visual presentatio
 
 PROFILY / PRE-SEED
 
-One profile. More opportunities.
+Hands-free applications today. Direct hiring tomorrow.
 
-Hands-free applications today, direct hiring tomorrow.
+A hiring network built around what people can do, not piles of resumes.
 
-Rituraj Basak / December 2026
+December 2026
 
-Your professional profile
+One profile
 
-Skills, experience, preferences
+Relevant jobs
 
-Profily matching
+Next steps
 
-Eligibility and relevant opportunities
+## 2. Hiring wastes time before the interview
 
-Next steps when selected
+The same hiring process creates friction for candidates, recruiters and founders.
 
-Interview, assessment or invitation
+Job seekers
 
-## 2. Hiring wastes time on both sides
+Repeated forms, accounts and tailored resumes consume interview preparation time.
 
-73 applicants for 3 interviews and 1 offer, on average globally.
+Recruiters
 
-Candidates Repeated forms, accounts and resumes consume time that could go into interview preparation.
+Popular roles attract too many applicants. Specialist roles may receive too few suitable candidates.
 
-Recruiters Large applicant pools hide genuine talent. Specialist roles may get too few suitable candidates.
+Founders
 
-Founders Want to hire directly without HR, but cannot spend days screening hundreds of applications.
+They want to hire directly without an HR team or days spent screening resumes.
 
-Eliminate repetitive applications and unnecessary screening.
+GLOBAL AVERAGE PER OPENING 73 Applicants
 
-*Source: SmartRecruiters Global Recruitment Benchmarks 2026 (aggregate; role-specific outcomes vary).*
+3 Interviews
 
-## 3. AI changes the cost of applying
+1 Offer
 
-Application volume has risen. Automation makes the screening problem more urgent.
+Qualified applicants can get lost in the volume.
 
-3×
+*Source: SmartRecruiters Global Recruitment Benchmarks 2025–2026 (global aggregate, role-level outcomes vary).*
 
-Applications per hire
+## 3. AI makes application volume a bigger problem
 
-Ashby customer data, 2021 to 2024
+The cost of applying is falling faster than the time available to evaluate applicants.
 
-AI lowers application effort
+APPLICATIONS PER HIRE 3×
 
-Browser agents already find roles, generate tailored files and complete forms.
+Increase from 2021 to 2024 across Ashby customers.
 
-Screening needs better signals
+More applications
 
-Structured eligibility and evidence help distinguish real alignment from keyword polish.
+AI agents can find jobs, tailor resumes and submit forms at scale.
 
-*Source: Ashby 2026 Talent Trends; Tsenta AI Disclosure and pricing, Dec 2026.*
+Weaker screening signals
 
-## 4. One profile, two ways to get hired
+Keyword-optimized resumes make it harder to distinguish genuine skills and alignment.
 
-The proposed matching workflow connects job seekers and employers through the same filters.
+Profily matches structured candidate facts before applications or invitations.
 
-Candidate shares context
+*Sources: Ashby 2026 Talent Trends (2021–2024); Tsenta AI Disclosure (Dec 2026).*
 
-Skills, experience and preferences
+## 4. One profile powers both sides
 
-AI organizes the profile
+Proposed product workflow: one shared set of candidate data and filters.
 
-Confirms missing facts with the user
+Candidate context
+
+Experience, skills, preferences
+
+Profile agent
+
+Organizes facts; asks for gaps
 
 Shared candidate data and filters
 
-One searchable profile, with access based on consent
+Searchable facts, eligibility and availability
 
 Job application agent
 
-Checks job listings against the filters. Applies to eligible jobs and sends updates.
+Find jobs, match eligible candidates, apply and track next steps
 
-Recruiter searches candidates
+Recruiter dashboard
 
-Filters by role requirements, then directly invites aligned, interested people.
-
-Every reusable profile helps build a hiring network beyond traditional applications.
+Set filters (manual or AI), select candidates and send invitations
 
 ![Shared matching workflow rendered from LaTeX](investor-workflow.png)
 
-## 5. Let candidates prepare for interviews
+## 5. Applications run in the background
 
-Proposed workflow. Candidates authorize the scope and can pause automation.
+The agent scans job openings and matches each one against candidate profiles.
 
-Profile
-
-Enter context once
+1
 
 Discover
 
-Scan supported jobs regularly
+Find new jobs
+
+2
 
 Match
 
-Check eligibility with shared filters
+Check eligible candidates
+
+3
 
 Apply
 
-Tailor and submit
+Tailor resumes and submit
+
+4
+
+Track
+
+Track replies and status
+
+5
 
 Notify
 
-Send next steps
+Show next steps
 
-Fewer repeated forms. Clear status. Human action only when needed.
+Focus on interviews, not application forms.
 
-## 6. Founders can search before posting a job
+Routine confirmations stay in the application history. Candidates see the next steps that matter.
 
-Recruiters choose filters manually or describe requirements to AI.
+## 6. Hire directly without an HR department
 
-“Find engineers open to startups, with shipped TypeScript and PostgreSQL projects, available within 30 days.”
+Founders specify what they need, then select candidates who match.
 
-Founder reviews criteria before search. Only permitted, job-relevant fields are used.
+TRADITIONAL HIRING
 
-Generated filters
+Post a job
 
-Skills TypeScript, PostgreSQL
+Collect and scan resumes
 
-Experience Shipped projects
+Screen the applicant pool
 
-Availability Within 30 days
+Resume scanning and ATS matching add time and cost before qualified candidates are contacted.
 
-Candidate interest Early-stage companies
+PROFILY / ILLUSTRATIVE SEARCH
 
-Review shortlist and send individual invitations
+“Find engineers open to startups, with TypeScript experience and availability within 30 days.”
+
+Skills: TypeScript Availability: 30 days
+
+Candidate A · Matches requirements
+
+Candidate B · Matches requirements
+
+Send invitations to selected candidates
+
+Reports lower a profile’s rank for that recruiter.
 
 ## 7. A large market already pays for hiring
 
-Employer subscription scenario anchored in 6M US employer firms. Not a forecast.
+US employer subscription scenario at an assumed $100 per month.
 
-$19.8B
+INCUMBENT REVENUE $19.8B
 
-LinkedIn total FY2026 revenue
+LinkedIn FY2026 total revenue
 
 $9.67B
 
-Recruit HR Tech FY ended Mar 2026
+Recruit HR Technology, FY ended March 2026
 
-TAM ceiling $7.2B
+EMPLOYER SUBSCRIPTION SCENARIO
 
-6M × $1,200/yr
+$7.2B TAM ceiling: 6M firms
 
-SAM scenario $360M
+$360M SAM: assumed 5%
 
-300k (assumed 5%) × $1,200
+$1.2M SOM: 1,000 employers
 
-SOM target $1.2M
+Illustrative price and reach, not a forecast. Incumbent revenue is not the addressable market.
 
-1,000 × $1,200/yr
+*Sources: Microsoft FY2026 Annual Report; Recruit FY2025 results; US Census 2025 ABS (2024).*
 
-Illustrative price and reach. Candidate revenue excluded.
+## 8. Two hiring markets are converging
 
-*Sources: Microsoft FY2026 AR; Recruit FY2025 results; US Census 2025 ABS (2024); assumptions in SOURCES.md.*
+Profily proposes one profile for external job applications and direct candidate discovery.
 
-## 8. Two markets are converging
+ALTERNATIVE ESTABLISHED STRENGTH PROFILY APPROACH
 
-Existing products validate both sides. Profily proposes one shared profile.
+Tsenta / Simplify Candidate application automation Reusable candidate data powers employer search
 
-APPLICATIONS
+LinkedIn / Wellfound AI sourcing, filters and employer outreach
 
-Tsenta, Simplify
+Candidate-side automation feeds the same search
 
-Job search and automation. Tsenta offers 25 free applications and paid volume tiers.
+Fika Jobs Persistent profiles and AI interviews
 
-SOURCING
+Structured eligibility filters plus external applications
 
-LinkedIn, Indeed
+Competitive advantage depends on better matches and repeat employer usage.
 
-Large established recruiting networks. Wellfound already offers AI sourcing and startup outreach.
-
-EMERGING
-
-Fika Jobs
-
-Raised $4M pre-seed in 2026 for persistent candidate profiles and AI interviews.
-
-Differentiation must be proven through match quality, trust and conversion.
-
-*Sources: Tsenta official pricing; Wellfound Reach support; TechCrunch, June 23 2026.*
+*Sources: Tsenta pricing and AI Disclosure; LinkedIn Recruiter AI Search; Wellfound Reach; TechCrunch, June 2026.*
 
 ## 9. Two subscriptions, one free profile
 
-Proposed model. Pricing and allowances remain unvalidated.
+Free candidate registration builds the searchable network.
 
-Free for every candidate Profile and opt-in discovery
+Free candidate profile Registration and candidate discovery
 
 Candidate subscription
 
-Monthly application allowances, truthful resume personalization and status tracking. Test 20–25 introductory credits.
+Monthly automatic application allowances.
+
+Optional introductory offers.
 
 Employer subscription
 
-Monthly access to granular search, shortlists and individual invitations. Early design partner discounts.
+Monthly access to candidate filters, shortlists and invitations.
 
-Employer revenue can grow as manual applications decline.
+Early design partner discounts.
 
-## 10. Start with founder-led technical hiring
+Proposed pricing: validate willingness to pay before committing to tiers.
 
-Proposed starting market: lean technical teams and candidates seeking startup roles.
+## 10. Candidate acquisition builds the employer network
 
-SUPPLY
+Start with candidates seeking technical roles and founders who hire directly.
 
 Candidate utility
 
-Communities, referrals and relevant partnerships. Let candidates automate their existing search.
+Hands-free applications; acquire through career communities
 
-DEMAND
+Searchable profiles
 
-5–10 pilot firms
+Add missing facts and reduce repeat screening
 
-Founder-led outbound, discounted pilots and weekly feedback on filter quality.
+Employer demand
 
-REPEAT
+Target 5–10 founder design partners
 
-Prove outcomes
+More direct invitations encourage candidates to keep profiles current.
 
-Measure time to shortlist, relevant invite responses and paid employer retention before expanding.
+Expand role by role when candidate density, shortlist quality and repeat employer use support it.
 
-Expand by role and geography only when candidate density supports employer demand.
+## 11. Measure outcomes that matter to both sides
 
-## 11. Founder and product progress
+Proposed commercial milestones for the first focused hiring cohort.
 
-Rituraj Basak is building from firsthand job application experience.
+CANDIDATE OUTCOMES
 
-FOUNDER
+Time returned to candidates
 
-Lived problem
+Track application time saved and interviews per eligible submission.
 
-Reports roughly 20 referrals obtained through Reddit and LinkedIn. Referrals are not hiring outcomes.
+EMPLOYER OUTCOMES
 
-PROTOTYPE
+Time to a relevant shortlist
 
-Controlled tests
+Track fit, invitation response and repeat employer use.
 
-Personalized outreach code; isolated job workflow and packaged browser checks in #24 and #28.
+5–10 design partners
 
-NEXT
+Proposed pilot target, not current customers.
 
-Prove live demand
+Cost per confirmed application
 
-Real integrations and reliability remain open. Validate candidate outcomes and paying employers.
+Measure variable cost and employer willingness to pay.
 
-Next: validate live workflows and employer demand.
+## 12. Funding builds the application-free hiring network
 
-*Source: founder account; Profily ADR 2026-11-03, #24 and #28.*
+Pre-seed financing: proposed uses and outcomes.
 
-## 12. Funding turns the prototype into proof
+USE OF FUNDS WHAT EACH INVESTMENT ENABLES
 
-Pre-seed round. Proposed use of proceeds and validation milestones.
+Cloud infrastructure Run reliable application agents and matching
 
-Use of funds
+Hiring and salaries Build the product and support early users
 
-Cloud infrastructure and hosted execution
+Promotions and acquisition Grow the initial candidate network
 
-Engineering hires and salaries
+Partnerships and discounts Recruit founder design partners
 
-Promotions and candidate acquisition
-
-Partnerships and early discounts
-
-Security, support and reserve
-
-Milestones
-
-Validated authorized applications and costs
-
-Dense candidate cohort and 5–10 employer design partners
-
-Repeat usage and willingness to pay
-
-Round amount and runway: pending founder confirmation.
+Round amount and runway: pending founder confirmation. Rituraj Basak / Profily

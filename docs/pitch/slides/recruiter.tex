@@ -1,21 +1,24 @@
-\begin{pitchslide}{Founders can search before posting a job}{Recruiters choose filters manually or describe requirements to AI.}{}
-\panel{48}{165}{408}{300}{Surface}
-\txt{68}{185}{368}{27}{Ink}{\bfseries}{“Find engineers open to startups, with shipped TypeScript and PostgreSQL projects, available within 30 days.”}
-\txt{68}{355}{368}{18}{Muted}{\mdseries}{Founder reviews criteria before search. Only permitted, job-relevant fields are used.}
-\draw[->,>=stealth,Muted,line width=1.6bp] (460,315) -- (491,315);
-\panel{500}{165}{412}{300}{Surface}
-\txt{520}{185}{372}{26}{Gold}{\bfseries}{Generated filters}
-\txt{520}{241}{145}{15}{Muted}{\mdseries}{Skills}
-\txt{670}{241}{220}{15}{Ink}{\bfseries}{TypeScript, PostgreSQL}
-\draw[Line] (520,273) -- (892,273);
-\txt{520}{283}{145}{15}{Muted}{\mdseries}{Experience}
-\txt{670}{283}{220}{15}{Ink}{\bfseries}{Shipped projects}
-\draw[Line] (520,315) -- (892,315);
-\txt{520}{325}{145}{15}{Muted}{\mdseries}{Availability}
-\txt{670}{325}{220}{15}{Ink}{\bfseries}{Within 30 days}
-\draw[Line] (520,357) -- (892,357);
-\txt{520}{367}{145}{15}{Muted}{\mdseries}{Candidate interest}
-\txt{670}{367}{220}{15}{Ink}{\bfseries}{Early-stage companies}
-\draw[Line] (520,399) -- (892,399);
-\txt{520}{421}{370}{16}{Green}{\bfseries}{Review shortlist and send individual invitations}
+\begin{pitchslide}{Hire directly without an HR department}{Founders specify what they need, then select candidates who match.}{}
+
+\txt{48}{168}{402}{17}{Muted}{\bfseries}{TRADITIONAL HIRING}
+\txt{48}{200}{400}{22}{Ink}{\bfseries}{Post a job}
+\draw[flowarrow] (65,234)--(65,255);
+\txt{48}{266}{400}{22}{Ink}{\bfseries}{Collect and scan resumes}
+\draw[flowarrow] (65,300)--(65,321);
+\txt{48}{332}{400}{22}{Ink}{\bfseries}{Screen the applicant pool}
+\txt{48}{387}{400}{18}{Muted}{\mdseries}{Resume scanning and ATS matching add time and cost before qualified candidates are contacted.}
+\draw[Line] (471,163)--(471,470);
+\panel{492}{165}{420}{307}{Surface}
+\txt{512}{181}{380}{16}{Gold}{\bfseries}{PROFILY  /  ILLUSTRATIVE SEARCH}
+\txt{512}{213}{380}{19}{Ink}{\mdseries}{“Find engineers open to startups, with TypeScript experience and availability within 30 days.”}
+\draw[Line] (512,280)--(892,280);
+\txt{512}{292}{380}{16}{Muted}{\bfseries}{Skills: TypeScript     Availability: 30 days}
+\foreach \y/\l in {337/{Candidate A   ·   Matches requirements},375/{Candidate B   ·   Matches requirements}}{
+ \draw[Green,line width=1bp,rounded corners=2bp] (513,\y) rectangle (527,\y+14);
+ \draw[Green,line width=1.5bp] (516,\y+7)--(519,\y+10)--(524,\y+4);
+ \txt{539}{\y-2}{350}{16}{Ink}{\mdseries}{\l}
+}
+\fill[Green,rounded corners=6bp] (512,418) rectangle (892,454);
+\ctxt{702}{426}{360}{16}{Bg}{\bfseries}{Send invitations to selected candidates}
+\txt{48}{473}{420}{15}{Green}{\bfseries}{Reports lower a profile’s rank for that recruiter.}
 \end{pitchslide}

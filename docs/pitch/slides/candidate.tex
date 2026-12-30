@@ -1,22 +1,13 @@
-\begin{pitchslide}{Let candidates prepare for interviews}{Proposed workflow. Candidates authorize the scope and can pause automation.}{}
-\panel{48}{208}{156}{150}{Surface}
-\txt{62}{225}{128}{21}{Gold}{\bfseries}{Profile}
-\txt{62}{269}{128}{17}{Muted}{\mdseries}{Enter context once}
-\draw[->,>=stealth,Muted,line width=1.6bp] (205,279) -- (221,279);
-\panel{223}{208}{156}{150}{Surface}
-\txt{237}{225}{128}{21}{Gold}{\bfseries}{Discover}
-\txt{237}{269}{128}{17}{Muted}{\mdseries}{Scan supported jobs regularly}
-\draw[->,>=stealth,Muted,line width=1.6bp] (380,279) -- (396,279);
-\panel{398}{208}{156}{150}{Surface}
-\txt{412}{225}{128}{21}{Gold}{\bfseries}{Match}
-\txt{412}{269}{128}{17}{Muted}{\mdseries}{Check eligibility with shared filters}
-\draw[->,>=stealth,Muted,line width=1.6bp] (555,279) -- (571,279);
-\panel{573}{208}{156}{150}{Surface}
-\txt{587}{225}{128}{21}{Gold}{\bfseries}{Apply}
-\txt{587}{269}{128}{17}{Muted}{\mdseries}{Tailor and submit}
-\draw[->,>=stealth,Muted,line width=1.6bp] (730,279) -- (746,279);
-\panel{748}{208}{156}{150}{Surface}
-\txt{762}{225}{128}{21}{Gold}{\bfseries}{Notify}
-\txt{762}{269}{128}{17}{Muted}{\mdseries}{Send next steps}
-\txt{48}{400}{864}{23}{Ink}{\bfseries}{Fewer repeated forms. Clear status. Human action only when needed.}
+\begin{pitchslide}{Applications run in the background}{The agent scans job openings and matches each one against candidate profiles.}{}
+
+\foreach \x/\num/\head/\body in {122/1/Discover/{Find new jobs},300/2/Match/{Check eligible candidates},478/3/Apply/{Tailor resumes and submit},656/4/Track/{Track replies and status},834/5/Notify/{Show next steps}}{
+ \fill[Surface,rounded corners=12bp] (\x-75,238) rectangle (\x+75,364);
+ \fill[Gold] (\x,198) circle (18bp);
+ \node[font=\bfseries\fontsize{17bp}{19bp}\selectfont,text=Bg] at (\x,198) {\num};
+ \ctxt{\x}{257}{126}{21}{Ink}{\bfseries}{\head}
+ \ctxt{\x}{295}{126}{17}{Muted}{\mdseries}{\body}
+}
+\foreach \x in {197,375,553,731}{\draw[flowarrow] (\x+3,300)--(\x+24,300);}
+\txt{48}{410}{864}{28}{Green}{\bfseries}{Focus on interviews, not application forms.}
+\txt{48}{455}{864}{18}{Muted}{\mdseries}{Routine confirmations stay in the application history. Candidates see the next steps that matter.}
 \end{pitchslide}
