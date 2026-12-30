@@ -82,35 +82,29 @@ Recruiters may miss genuinely suitable candidates when screening relies on keywo
 
 ## 4. One profile powers both sides
 
-AI organizes candidate information into searchable facts for job applications and direct hiring
+A shared candidate database supports automated applications and direct hiring
 
-Candidate details
+Candidate form
 
-Enter professional details once
+Contact details, skills, projects, education, experience and work eligibility
 
-AI profile assistant
+Candidate database
 
-Organizes facts and asks for missing details
+Structured data fields
 
-Searchable profile
+Reusable candidate information
 
-Skills and projects
+Shared search filters
 
-Education and experience
+Job-relevant criteria
 
-Location and work eligibility
+Hands-free applications
 
-Preferences and availability
-
-Credibility signals
-
-AI applies for you
-
-Find eligible jobs and apply on your behalf
+AI matches jobs, tailors resumes and applies for you
 
 Recruiter search
 
-Use shared filters, select and invite candidates
+Filter, select and invite suitable candidates
 
 One profile replaces repeated forms and resume parsing for matching.
 
@@ -264,23 +258,23 @@ Send invitations to selected candidates
 
 *Illustrative search, not a live product screenshot.*
 
-## 10. Profiles improve as new information is needed
+## 10. New requirements improve the platform for everyone
 
-A comprehensive profile captures details a one-page resume cannot and grows as needed.
+AI extends the shared candidate form as it encounters new questions during applications
 
-New question
+New requirement
 
-A role asks about a certification the profile lacks
+A job asks for information that existing fields cannot provide
 
-Candidate adds it
+Global fields update
 
-The profile agent asks for the missing detail once
+AI adds a reusable field and updates the form, database and applicable filters
 
-Update profile
+Notify all candidates
 
-New facts become reusable search filters
+Every candidate receives notice of the new field and can add information
 
-Future applications benefit from an increasingly complete profile.
+Applications continue wherever existing information is sufficient.
 
 ## 11. Find genuine candidates, beyond polished resumes
 

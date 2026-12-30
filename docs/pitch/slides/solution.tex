@@ -1,28 +1,24 @@
-\begin{pitchslide}{One profile powers both sides}{AI organizes candidate information into searchable facts for job applications and direct hiring}{Proposed product workflow.}
-\panel{48}{179}{210}{103}{Surface}
-\txt{65}{194}{176}{20}{Ink}{\bfseries}{Candidate details}
-\txt{65}{230}{176}{17}{Muted}{\mdseries}{Enter professional details once}
-\draw[flowarrow] (153,282)--(153,311);
-\panel{48}{317}{210}{116}{Surface}
-\txt{65}{331}{176}{20}{Gold}{\bfseries}{AI profile assistant}
-\txt{65}{364}{176}{17}{Muted}{\mdseries}{Organizes facts and asks for missing details}
-\draw[flowarrow,Gold] (258,375)--(292,375);
-\fill[Gold!9!Surface,rounded corners=14bp] (300,179) rectangle (590,433);
-\draw[Gold,rounded corners=14bp,line width=1bp] (300,179) rectangle (590,433);
-\txt{320}{197}{250}{23}{Gold}{\bfseries}{Searchable profile}
-\draw[Line] (320,238)--(570,238);
-\foreach \y/\s in {251/{Skills and projects},282/{Education and experience},313/{Location and work eligibility},344/{Preferences and availability},375/{Credibility signals}}{
- \fill[Gold] (324,\y+9) circle (2.5bp);
- \txt{337}{\y}{230}{17}{Ink}{\mdseries}{\s}
-}
-\draw[flowarrow,Green] (590,305)--(614,305)--(614,234)--(642,234);
-\draw[flowarrow,Green] (590,305)--(614,305)--(614,375)--(642,375);
-\panel{648}{179}{264}{110}{Surface}
-\txt{666}{194}{228}{21}{Green}{\bfseries}{AI applies for you}
-\txt{666}{232}{228}{18}{Ink}{\mdseries}{Find eligible jobs and apply on your behalf}
-\panel{648}{317}{264}{116}{Surface}
-\txt{666}{331}{228}{21}{Green}{\bfseries}{Recruiter search}
-\txt{666}{369}{228}{18}{Ink}{\mdseries}{Use shared filters, select and invite candidates}
-\ctxt{480}{456}{864}{19}{Muted}{\mdseries}{One profile replaces repeated forms and resume parsing for matching.}
+\begin{pitchslide}{One profile powers both sides}{A shared candidate database supports automated applications and direct hiring}{Proposed product workflow.}
+\panel{48}{213}{220}{160}{Surface}
+\txt{65}{230}{186}{23}{Ink}{\bfseries}{Candidate form}
+\txt{65}{271}{186}{17}{Muted}{\mdseries}{Contact details, skills, projects, education, experience and work eligibility}
+\draw[flowarrow,Gold] (268,293)--(302,293);
+\fill[Gold!9!Surface,rounded corners=14bp] (310,186) rectangle (590,400);
+\draw[Gold,rounded corners=14bp,line width=1bp] (310,186) rectangle (590,400);
+\txt{329}{205}{242}{23}{Gold}{\bfseries}{Candidate database}
+\draw[Line] (329,244)--(571,244);
+\txt{329}{262}{242}{19}{Ink}{\bfseries}{Structured data fields}
+\txt{329}{291}{242}{17}{Muted}{\mdseries}{Reusable candidate information}
+\draw[Line] (329,324)--(571,324);
+\txt{329}{343}{242}{19}{Ink}{\bfseries}{Shared search filters}
+\txt{329}{370}{242}{16}{Muted}{\mdseries}{Job-relevant criteria}
+\draw[flowarrow,Green] (590,293)--(616,293)--(616,236)--(642,236);
+\draw[flowarrow,Green] (590,293)--(616,293)--(616,350)--(642,350);
+\panel{648}{186}{264}{100}{Surface}
+\txt{666}{202}{228}{21}{Green}{\bfseries}{Hands-free applications}
+\txt{666}{239}{228}{18}{Ink}{\mdseries}{AI matches jobs, tailors resumes and applies for you}
+\panel{648}{300}{264}{100}{Surface}
+\txt{666}{316}{228}{21}{Green}{\bfseries}{Recruiter search}
+\txt{666}{353}{228}{18}{Ink}{\mdseries}{Filter, select and invite suitable candidates}
+\ctxt{480}{454}{864}{19}{Muted}{\mdseries}{One profile replaces repeated forms and resume parsing for matching.}
 \end{pitchslide}
-
