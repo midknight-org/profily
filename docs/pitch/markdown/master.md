@@ -20,79 +20,65 @@ Next steps
 
 ## 2. Hiring wastes time on both sides
 
-Qualified candidates can disappear in the volume, while specialist roles may attract too few.
+Qualified candidates disappear in crowded applicant pools, while specialist roles may attract too few.
 
 Job seekers
 
-Repeated forms, accounts and resumes take time away from interview preparation.
+Repeated forms and resumes take time away from interview preparation.
 
 Recruiters
 
-Too many unsuitable applications obscure genuine talent.
+High volumes can bury genuine candidates among unsuitable applications.
 
 Founders
 
 Hiring without HR should not mean days spent screening resumes.
 
-AVERAGE HIRING FUNNEL
-
-73
+WHAT HAPPENS TO 1,000 APPLICATIONS? 1,000
 
 Applications
 
-3
+75
 
-Interviews
+Screened
 
-1
+32
 
-Offer
+First interviews
 
-*Source: SmartRecruiters, Global Recruitment Benchmarks 2025–2026, global averages per opening.*
+5
+
+Hires
+
+*Source: Greenhouse, The Hire Standard, fall 2026. 161.8M applications across 9,473 US companies, January–August 2026.*
 
 ## 3. When every resume looks suitable
 
-AI lowers the cost of applying. Keyword matching becomes a weaker signal of genuine fit.
+AI makes applications easier to produce and genuine candidate fit harder to judge.
 
-APPLICATIONS PER HIRE 3×
+APPLICATIONS PER RECRUITER 5.1×
 
-Growth from 2021 to 2024 across Ashby customers.
+The 2022 workload per recruiter
+
+2022
+
+Reported in 2026
 
 AI makes applying easy
 
-Browser agents can find jobs, tailor resumes and submit applications at scale.
+General-purpose browser agents tailor resumes and submit applications at scale.
 
 Apparent fit becomes common
 
-Resumes can match the job description even when experience or interest does not.
+Job-description keywords can hide gaps in skills, experience or genuine interest.
 
-Employers need better signals
+Screening becomes an arms race
 
-More screening may still miss qualified people. Direct discovery becomes attractive.
+More automated screening can still miss qualified people. Employers need better signals.
 
-*Source: Ashby, 2026 Talent Trends: Recruiter Productivity (2021–2024). Volume growth does not isolate AI as its cause.*
+*Source: Greenhouse, The Hire Standard, April 2026. Applications per recruiter increased over 411% since 2022. AI is not the only cause.*
 
-## 4. Profily is designed for the AI hiring transition
-
-Both products can create value now. AI application noise may increase employer demand.
-
-CANDIDATE OPPORTUNITY
-
-Automate applications
-
-Save candidates time and build reusable profiles, even without employer adoption.
-
-EMPLOYER OPPORTUNITY
-
-Discover suitable talent
-
-Bypass noisy applicant funnels and find candidates using actual requirements.
-
-One candidate network serves both markets
-
-*Commercial thesis, not a forecast of adoption or willingness to pay.*
-
-## 5. One profile powers both sides
+## 4. One profile powers both sides
 
 AI organizes candidate context into searchable facts that both workflows can use.
 
@@ -118,27 +104,27 @@ Credibility signals
 
 Application agent
 
-Find jobs, match candidates, apply
+Find jobs, filter eligible candidates, apply
 
 Recruiter search
 
 Filter with AI or manually, invite matches
 
-One reusable profile replaces repeated forms and resume-based matching.
+One profile replaces repeated forms and resume parsing for matching.
 
 *Proposed product workflow.*
 
 ![Shared matching workflow rendered from LaTeX](master-workflow.png)
 
-## 6. Your job search runs in the background
+## 5. Your job search runs in the background
 
-The agent discovers new openings and checks candidate eligibility and preferences before applying.
+The agent continuously discovers jobs and checks eligibility and preferences before applying.
 
 1
 
 Discover
 
-Find fresh job openings
+Discover openings early
 
 2
 
@@ -164,13 +150,13 @@ Notify
 
 Surface interviews and next steps
 
-Focus on interviews and life.
+Focus on interviews, not applications.
 
-Routine confirmations stay in one application history. Relevant next steps reach the candidate.
+Routine confirmations stay in the history. Direct discovery can reduce reliance on referrals.
 
-## 7. Founders can hire directly without HR
+## 6. Founders can hire directly without HR
 
-Specify requirements and invite selected candidates instead of screening a pile of resumes.
+Search and invite selected candidates, even before advertising a vacancy.
 
 Traditional hiring
 
@@ -180,7 +166,7 @@ Collect and parse resumes
 
 Screen applicants
 
-Screening consumes founder time and adds cost.
+Resume parsing and matching add time and cost. Structured filters bypass that step.
 
 ILLUSTRATIVE SEARCH
 
@@ -198,9 +184,9 @@ Send invitations to selected candidates
 
 *Illustrative search, not a live product screenshot.*
 
-## 8. Profiles improve as new information is needed
+## 7. Profiles improve as new information is needed
 
-Each reusable answer can improve future applications and recruiter searches.
+A comprehensive profile captures details a one-page resume cannot and grows as needed.
 
 New question
 
@@ -216,7 +202,7 @@ New facts become reusable search filters
 
 Future applications benefit from an increasingly complete profile.
 
-## 9. Find genuine candidates, beyond polished resumes
+## 8. Find genuine candidates, beyond polished resumes
 
 Search structured claims and assess credibility without relying on resume keywords.
 
@@ -244,23 +230,59 @@ Cross-recruiter signals can inform credibility after review.
 
 *Planned verification capability and recruiter feedback model.*
 
-## 10. Recruitment software is a global opportunity
+## 9. Profily is designed for the AI hiring transition
 
-Recruitment agencies demonstrate adjacent spending. Software is a closer commercial category.
+Candidate automation builds a network that employers can use as AI application volume grows.
+
+CANDIDATE OPPORTUNITY
+
+Automate applications
+
+Save candidates time and build reusable profiles, even before employers join.
+
+EMPLOYER OPPORTUNITY
+
+Discover suitable talent
+
+Pay to find suitable candidates through actual requirements, not application volume.
+
+One candidate network serves both markets
+
+*Commercial thesis, not a forecast of adoption or willingness to pay.*
+
+## 10. The world already spends billions finding talent
+
+Recruitment services and established hiring platforms demonstrate spending at global scale.
+
+€81B
+
+Global direct recruitment agency revenue
+
+2024 annual revenue from placing talent.
+
+$9.67B
+
+Recruit HR Technology
+
+Revenue, FY ended Mar 2026
+
+$19.82B LinkedIn
+
+Total FY2026 revenue
+
+$140B
+
+Recruit Holdings market cap, approx. Dec 2026
 
 $2.5–3.4B
 
-Global recruitment software market
+2025 global recruitment software estimates
 
-Two published 2025 estimates using different market definitions. Category context, not Profily’s measured TAM.
+Category spending, company revenue and valuation are distinct from Profily’s addressable market.
 
-2.5M
+*Sources: WEC Industry Impact Report 2026, Fig. 11 (2024); Recruit FY2025 results (Mar 2026); Microsoft FY2026; PitchBook (Dec 25, 2026); IMARC and Fortune Business*
 
-Direct recruitment agency placements globally in 2024
-
-Initial buyer: lean teams actively hiring technical talent.
-
-*Sources: Fortune Business Insights and IMARC, Recruitment Software Market (2025 estimates); WEC, Industry Impact Report 2026 (2024 placements).*
+*Insights (2025).*
 
 ## 11. Technical hiring is a focused entry market
 
@@ -290,7 +312,7 @@ Tsenta / Simplify Automating or assisting job applications
 
 LinkedIn / Wellfound Recruiter search and candidate outreach
 
-Fika Jobs Reusable profiles and AI interviews
+Fika Jobs Video profiles, AI interviews; $4M pre-seed (2026)
 
 Profily Apply and hire from the same profile
 
@@ -336,7 +358,7 @@ Eligibility and preferences connect applications with employer searches.
 
 Hiring relationships
 
-Repeat employers, candidate interest and credibility signals improve discovery.
+Repeat employers and current candidate interest sustain discovery beyond a single job search.
 
 The advantage grows with useful, current profiles and repeat employer usage.
 
@@ -350,7 +372,7 @@ Free candidate profile Registration and candidate discovery
 
 Candidate subscription
 
-Monthly automatic application allowances.
+Monthly subscription for automatic applications.
 
 Optional early application offers.
 
@@ -360,7 +382,7 @@ Monthly access to candidate filters, shortlists and invitations.
 
 Early design partner discounts.
 
-Employer revenue can grow even as applications become unnecessary.
+Recurring employer revenue can grow as applications become unnecessary.
 
 ## 16. Acquire candidates and founders in parallel
 
@@ -396,15 +418,15 @@ EMPLOYER OUTCOMES
 
 Time to a relevant shortlist
 
-Measure mandatory-fit precision, invite response and repeat use.
-
-Paid employer adoption
-
-Track subscription conversion and retention.
+Track qualified shortlists, invite responses and repeat use.
 
 Cost per confirmed application
 
-Include failed attempts and measure subscription margins.
+Include failed attempts; track candidate retention and subscription margins.
+
+Paid employer adoption
+
+Track paid conversion, repeat hiring and employer retention.
 
 ## 18. Investment builds the application-free hiring network
 

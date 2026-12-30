@@ -1,13 +1,15 @@
-\begin{pitchslide}{Hiring wastes time on both sides}{Qualified candidates can disappear in the volume, while specialist roles may attract too few.}{Source: SmartRecruiters, Global Recruitment Benchmarks 2025–2026, global averages per opening.}
-\foreach \x/\heading/\body in {48/{Job seekers}/{Repeated forms, accounts and resumes take time away from interview preparation.},344/{Recruiters}/{Too many unsuitable applications obscure genuine talent.},640/{Founders}/{Hiring without HR should not mean days spent screening resumes.}}{
+\begin{pitchslide}{Hiring wastes time on both sides}{Qualified candidates disappear in crowded applicant pools, while specialist roles may attract too few.}{Source: Greenhouse, The Hire Standard, fall 2026. 161.8M applications across 9,473 US companies, January–August 2026.}
+\foreach \x/\heading/\body in {48/{Job seekers}/{Repeated forms and resumes take time away from interview preparation.},344/{Recruiters}/{High volumes can bury genuine candidates among unsuitable applications.},640/{Founders}/{Hiring without HR should not mean days spent screening resumes.}}{
  \txt{\x}{179}{260}{23}{Gold}{\bfseries}{\heading}
- \txt{\x}{223}{260}{19}{Ink}{\mdseries}{\body}
+ \txt{\x}{222}{260}{19}{Ink}{\mdseries}{\body}
 }
 \draw[Line] (328,178)--(328,306); \draw[Line] (624,178)--(624,306);
-\txt{48}{337}{864}{15}{Muted}{\bfseries}{AVERAGE HIRING FUNNEL}
-\foreach \x/\n/\s/\c in {192/73/Applications/Ink,480/3/Interviews/Gold,768/1/Offer/Green}{
- \ctxt{\x}{365}{235}{49}{\c}{\bfseries}{\n}
- \ctxt{\x}{430}{235}{19}{Muted}{\mdseries}{\s}
+\txt{48}{327}{864}{15}{Muted}{\bfseries}{WHAT HAPPENS TO 1,000 APPLICATIONS?}
+\foreach \x/\n/\label/\c/\w in {48/{1,000}/Applications/Ink/182,270/75/Screened/Muted/13.65,492/32/{First interviews}/Gold/5.824,714/5/Hires/Green/.91}{
+ \txt{\x}{356}{190}{40}{\c}{\bfseries}{\n}
+ \txt{\x}{412}{190}{18}{Ink}{\mdseries}{\label}
+ \fill[Surface,rounded corners=3bp] (\x,454) rectangle (\x+182,462);
+ \fill[\c] (\x,454) rectangle (\x+\w,462);
 }
-\draw[flowarrow] (310,407)--(360,407); \draw[flowarrow] (600,407)--(650,407);
+\foreach \x in {237,459,681}{\draw[flowarrow] (\x,387)--(\x+22,387);}
 \end{pitchslide}
