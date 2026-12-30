@@ -84,3 +84,4 @@ Final two-pass XeLaTeX compilation passed geometry, safe text bounds and collisi
 
 Funding slide: make the investment rationale more concrete by identifying scaling, ongoing product operations, acquisition, introductory price subsidies during early adoption, and an operating reserve. Do not assert that a particular raise amount or a multi-year runway is sufficient absent a workload-derived budget.
 The revised funding slide was inspected at full size; the preceding 15 pages were pixel-identical to the reviewed build.
+Final wording refinement: clarified the cover, recruiter report ranking, employer acquisition and funding. Explicitly included team salaries, hiring-industry partners, career influencers and promotions. Re-rendered and visually inspected changed slides 1, 11, 15 and 16; all other 12 pages matched the reviewed render exactly.

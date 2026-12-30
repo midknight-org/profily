@@ -8,7 +8,7 @@ PROFILY / PRE-SEED
 
 AI applies for you. Direct hiring.
 
-A hiring network built around what people can do.
+One searchable profile for job seekers and employers.
 
 December 2026
 
@@ -284,7 +284,7 @@ Future applications benefit from an increasingly complete profile.
 
 ## 11. Find genuine candidates, beyond polished resumes
 
-Search structured claims and assess credibility without relying on resume keywords.
+Search candidate details and assess credibility without relying on resume keywords.
 
 Candidate qualifications
 
@@ -300,13 +300,13 @@ Report or downvote
 
 Flag inaccurate information.
 
-Lower rank in that searcher’s results Reduce repeated screening.
+Lower rank in that recruiter’s searches Reduce repeated screening.
 
 Request a correction
 
 Repeated reports notify the candidate.
 
-Cross-recruiter signals can inform credibility after review.
+Repeated reports may affect ranking across recruiters after review.
 
 *Planned verification capability and recruiter feedback model.*
 
@@ -372,7 +372,7 @@ Monthly access to candidate filters, shortlists and invitations.
 
 Recurring employer revenue can grow as applications become unnecessary.
 
-## 15. Reach candidates and hiring founders together
+## 15. Reach candidates and employers together
 
 Start with technical hiring in lean teams.
 
@@ -380,29 +380,29 @@ Attract candidates
 
 AI applies on their behalf
 
-Career communities, referrals and university partnerships.
+Career communities, influencers, referrals and universities.
 
-Attract founders
+Attract employers
 
-Active hiring opportunities
+Direct access to suitable candidates
 
-Founder communities, direct outreach and early partner discounts.
+Founder communities, hiring partners and direct outreach.
 
 First three employer pilots
 
 Measure candidate time saved, shortlist speed and employer renewals.
 
-## 16. Investment to launch, scale and sustain
+## 16. Funding to build, scale and sustain Profily
 
-Pre-seed capital supports growth while making early customer pricing accessible.
+Pre-seed funding supports operations, growth and affordable early pricing.
 
 Cloud infrastructure Scale job applications, matching and email tracking.
 
-Product and team Build, operate and support the platform.
+Team salaries Pay the team to develop, operate and support Profily.
 
-Customer acquisition Reach candidates and hiring founders through partnerships.
+Customer acquisition Hiring partners, career influencers and promotions.
 
-Early customer pricing Fund introductory discounts while recurring revenue grows.
+Early customer pricing Cover introductory discounts as recurring revenue grows.
 
 Operating reserve Maintain service and cover unexpected costs.
 

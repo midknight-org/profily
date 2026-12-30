@@ -76,3 +76,4 @@ Following the final review of old slides 14–18, merge the long-term advantage 
 
 ## Funding rationale
 Pre-seed capital should support launch and scaling, product and staffing, customer acquisition, introductory discounts for early customers during the transition to recurring revenue, and a contingency reserve. A possible raise amount and multi-year period for subsidized pricing are not independently validated: determine workload, monthly burn, discount economics, customer acquisition, operating reserve and achievable runway before asserting an amount or number of years. Keep those figures conditional, not a confirmed ask.
+Investor-facing funding language explicitly covers team salaries for developing, operating and supporting Profily, plus hiring-industry partnerships, career influencers and promotion. The go-to-market slide refers to employers as the audience while preserving founder communities as an acquisition channel.
