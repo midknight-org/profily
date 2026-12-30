@@ -34,7 +34,9 @@ Founders
 
 Hiring without HR should not mean days spent screening resumes.
 
-WHAT HAPPENS TO 1,000 APPLICATIONS? 1,000
+WHAT HAPPENS TO 1,000 APPLICATIONS?
+
+1,000
 
 Applications
 

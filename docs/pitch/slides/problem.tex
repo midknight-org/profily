@@ -5,12 +5,14 @@
 }
 \draw[Line] (328,178)--(328,306); \draw[Line] (624,178)--(624,306);
 \txt{48}{327}{864}{15}{Muted}{\bfseries}{WHAT HAPPENS TO 1,000 APPLICATIONS?}
-\foreach \x/\n/\label/\c/\w in {48/{1,000}/Applications/Ink/182,270/75/Screened/Muted/13.65,492/32/{First interviews}/Gold/5.824,714/5/Hires/Green/.91}{
- \txt{\x}{356}{190}{40}{\c}{\bfseries}{\n}
- \txt{\x}{412}{190}{18}{Ink}{\mdseries}{\label}
+\foreach \x/\n/\label/\c/\w in {48/{1,000}/Applications/Ink/182,275/75/Screened/Muted/13.65,503/32/{First interviews}/Gold/5.824,730/5/Hires/Green/.91}{
+ \ctxt{\x+91}{356}{182}{40}{\c}{\bfseries}{\n}
+ \ctxt{\x+91}{412}{182}{18}{Ink}{\mdseries}{\label}
  \fill[Surface,rounded corners=3bp] (\x,454) rectangle (\x+182,462);
  \fill[\c] (\x,454) rectangle (\x+\w,462);
 }
-\foreach \x in {237,459,681}{\draw[flowarrow] (\x,387)--(\x+22,387);}
+% Four equal stages; each connector sits in the inter-stage gutter
+% at the vertical centre of the numeral row, with equal clearance.
+\foreach \x in {239,466.5,694}{\draw[flowarrow] (\x,372)--(\x+27,372);}
 \end{pitchslide}
 
