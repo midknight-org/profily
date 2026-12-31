@@ -6,17 +6,23 @@ Generated from the compiled LaTeX source. The PDF remains the visual presentatio
 
 PROFILY / PRE-SEED
 
-AI applies for you. Direct hiring.
+AI applies for you. Employers find you directly.
 
-One searchable profile for job seekers and employers.
+One searchable profile, from the first application to direct hiring.
 
 December 2026
 
 One profile
 
-Relevant jobs
+Fill in your details once.
 
-Next steps
+AI applies for you
+
+Across suitable openings.
+
+Direct hiring
+
+Employers reach you directly.
 
 ## 2. Hiring wastes time on both sides
 
@@ -24,15 +30,15 @@ Qualified candidates disappear in crowded applicant pools, while specialist role
 
 Job seekers
 
-Repeated forms, resumes and uncertainty take time away from interview preparation.
+Repeated forms, resumes and waiting for replies steal time from interview preparation.
 
 Recruiters
 
-High volumes can bury genuine candidates among unsuitable applications.
+High application volumes hide suitable candidates and increase screening costs.
 
 Founders
 
-Hiring without HR should not mean days spent screening resumes.
+Founders want to hire directly, without an HR team or days of resume screening.
 
 WHAT HAPPENS TO 1,000 APPLICATIONS?
 
@@ -56,7 +62,7 @@ Hires
 
 ## 3. When every resume looks suitable
 
-As AI agents apply on behalf of candidates, genuine candidate fit becomes harder to judge
+Candidate fit becomes harder to judge as application volumes rise
 
 APPLICATIONS PER RECRUITER 5.1×
 
@@ -74,65 +80,163 @@ Tailored resumes look alike
 
 Even truthful resumes can match the same keywords, masking differences in skills and fit.
 
-Finding qualified people gets harder
+90% of surveyed US employers
 
-Recruiters may miss genuinely suitable candidates when screening relies on keyword fit.
+Believe they rejected genuine candidates whose applications looked fake or AI-generated.
 
-*Source: Greenhouse, The Hire Standard, April 2026. Applications per recruiter increased over 411% since 2022. Growth is not attributable to AI alone.*
+*Sources: Greenhouse, The Hire Standard (Apr 2026), 411% growth since 2022 (not attributable to AI alone); Future of Hiring Employer Report (Nov 2026), survey of 1,347 hiring*
+
+*professionals in five countries.*
 
 ## 4. One profile powers both sides
 
-A shared candidate database supports automated applications and direct hiring
+Candidates enter their details once. Both AI and employers use the same searchable information.
 
 Candidate form
 
-Contact details, skills, projects, education, experience and work eligibility
+Skills, projects, education, experience, eligibility and preferences
 
 Candidate database
 
-Structured data fields
+Structured profile fields
 
-Reusable candidate information
+Reusable candidate details
 
 Shared search filters
 
-Job-relevant criteria
+Job requirements and fit
 
 Hands-free applications
 
-AI matches jobs, tailors resumes and applies for you
+AI finds suitable jobs and applies on portals.
 
-Recruiter search
+Direct recruitment
 
-Filter, select and invite suitable candidates
+Employers filter profiles and contact candidates.
 
-One profile replaces repeated forms and resume parsing for matching.
-
-*Proposed product workflow.*
+The same data replaces repeated forms and initial resume matching.
 
 ![Shared matching workflow rendered from LaTeX](master-workflow.png)
 
-## 5. From automated applications to direct hiring
+## 5. AI applies for jobs on your behalf
 
-As AI applies for more candidates, employers may seek a better way to find suitable people
+Candidates can focus on interviews while Profily searches and applies continuously.
 
-CANDIDATE OPPORTUNITY
+Discover
 
-AI applies for candidates
+Find new openings across regions and job sources.
 
-Save candidates time and build reusable profiles, even before employers join.
+Match
 
-EMPLOYER OPPORTUNITY
+Check eligibility, skills and preferences.
 
-Discover suitable talent
+Apply
 
-Employers may pay to bypass application screening and find genuinely suitable, interested candidates.
+Create portal accounts, tailor resumes, fill and submit forms.
 
-One candidate network serves both markets
+Track
 
-*Commercial thesis, not a forecast of adoption or willingness to pay.*
+Record submissions, monitor replies and surface next steps.
 
-## 6. The world already spends billions finding talent
+Where AI applies
+
+Company portals, job aggregators, startup listings and email applications where appropriate.
+
+A dedicated application inbox
+
+A managed email address handles portal accounts, resumes and recruiter replies.
+
+## 6. Employers reach suitable candidates directly
+
+Founders can hire without a dedicated HR team or screening a large applicant pool.
+
+Traditional hiring Hiring with Profily
+
+Publish a vacancy and wait
+
+Collect and parse resumes
+
+Screen applicants for job requirements
+
+Reach out to shortlisted candidates
+
+Describe the hiring requirements
+
+Filter profiles manually or with AI
+
+Contact selected candidates directly
+
+Example: TypeScript engineers, eligible to work locally and available in 30 days.
+
+Skip inbound applications, resume parsing and initial ATS screening.
+
+## 7. New requirements improve the shared profile
+
+Application questions reveal missing information and expand the common candidate form.
+
+New question
+
+A portal asks for a detail the candidate form cannot yet capture.
+
+Update shared fields
+
+AI adds a reusable question to the form, database and applicable filters.
+
+Notify candidates
+
+All candidates can provide the new answer. Employers gain relevant search criteria.
+
+Applications continue wherever existing information is sufficient.
+
+## 8. Find genuine candidates, beyond polished resumes
+
+Search candidate details and assess credibility without relying on resume keywords.
+
+Candidate qualifications
+
+Search skills, projects and eligibility from candidate profiles. Clearly distinguish verified qualifications from self-reported ones.
+
+Verification badge
+
+Authorized checkers can verify selected qualifications.
+
+Recruiter feedback
+
+Report or downvote
+
+Flag inaccurate information.
+
+Lower rank in that recruiter’s searches Reduce repeated screening.
+
+Request a correction
+
+Repeated reports notify the candidate.
+
+Repeated reports may affect ranking across recruiters after review.
+
+*Planned verification capability and recruiter feedback model.*
+
+## 9. From automated applications to direct hiring
+
+Immediate value for candidates builds the network that employers can recruit from.
+
+Save candidates time
+
+AI handles repeated applications so job seekers have peace of mind.
+
+Grow the network
+
+More candidates create reusable profiles. New questions enrich the available data.
+
+Change hiring
+
+Employers discover suitable, interested candidates and contact them directly.
+
+Employers can join from the start
+
+As adoption grows, direct contact can replace traditional applications.
+
+## 10. The world already spends billions finding talent
 
 Recruitment services and established hiring platforms demonstrate spending at global scale.
 
@@ -166,7 +270,7 @@ Category spending, company revenue and valuation are distinct from Profily’s a
 
 *Business Insights (2025).*
 
-## 7. Start with technical hiring in lean teams
+## 11. Start with technical hiring in lean teams
 
 Founder-led hiring is a focused entry point into a global market.
 
@@ -190,139 +294,23 @@ Illustrative spend at one incumbent-priced seat per team for a full year. Not ac
 
 *Sources: Wellfound homepage and Recruit Pro pricing (Dec 2026); India PIB (Oct 2026 snapshot); Eurostat (2023 ICT hiring).*
 
-## 8. AI applies for jobs on your behalf
+## 12. A validated market for a better hiring model
 
-Profily finds openings, checks eligibility and preferences, then applies automatically
+Profily connects application automation and direct hiring through a common candidate profile.
 
-1
+EXISTING ALTERNATIVES PRODUCT FOCUS
 
-Discover
+Tsenta Automated applications, with plans to expand into employer hiring.
 
-Discover openings early
+Simplify Application tools and AI-powered talent search for employers.
 
-2
+LinkedIn / Wellfound Established candidate discovery and recruiter outreach.
 
-Match
+Profily One shared profile for both sides New application questions improve the shared form and filters.
 
-Check fit and eligibility
+Market signal: YC-backed Tsenta reported approx. $3M annualized revenue within three months.
 
-3
-
-Apply
-
-Tailor truthful resumes and submit
-
-4
-
-Track
-
-Log submissions and replies
-
-5
-
-Notify
-
-Show interviews and next steps
-
-Focus on interviews, not applications.
-
-Routine confirmations stay in the history. Spend less time searching and worrying about applications.
-
-## 9. Founders can hire directly without HR
-
-Search and invite selected candidates, even before advertising a vacancy.
-
-Traditional hiring
-
-Post a vacancy
-
-Collect and parse resumes
-
-Screen applicants
-
-Resume parsing and matching add time and cost. Structured filters bypass that step.
-
-ILLUSTRATIVE SEARCH
-
-“TypeScript engineers open to startups, eligible to work here, available in 30 days.”
-
-Required: TypeScript, work eligibility
-
-Preferred: startup interest, 30-day availability
-
-Candidate A 3 yrs, available now
-
-Candidate B 2 yrs, available in 30d
-
-Send invitations to selected candidates
-
-*Illustrative search, not a live product screenshot.*
-
-## 10. New requirements improve the platform for everyone
-
-AI extends the shared candidate form as it encounters new questions during applications
-
-New requirement
-
-A job asks for information that existing fields cannot provide
-
-Global fields update
-
-AI adds a reusable field and updates the form, database and applicable filters
-
-Notify all candidates
-
-Every candidate receives notice of the new field and can add information
-
-Applications continue wherever existing information is sufficient.
-
-## 11. Find genuine candidates, beyond polished resumes
-
-Search candidate details and assess credibility without relying on resume keywords.
-
-Candidate qualifications
-
-Search actual skills, project experience and eligibility. Separate self-reported facts from independently verified claims.
-
-Verification badge
-
-Authorized checkers can verify selected qualifications.
-
-Recruiter feedback
-
-Report or downvote
-
-Flag inaccurate information.
-
-Lower rank in that recruiter’s searches Reduce repeated screening.
-
-Request a correction
-
-Repeated reports notify the candidate.
-
-Repeated reports may affect ranking across recruiters after review.
-
-*Planned verification capability and recruiter feedback model.*
-
-## 12. Profily connects both sides of hiring
-
-One shared profile lets AI apply for candidates and employers hire directly.
-
-EXISTING ALTERNATIVE PRIMARY PRODUCT FOCUS
-
-Tsenta / Simplify Help candidates automate job applications
-
-LinkedIn / Wellfound Help recruiters find and contact candidates
-
-Traditional hiring tools Process and screen incoming applications
-
-Profily One shared, searchable candidate profile
-
-AI applies on candidates’ behalf. Employers use the same profiles to find and invite suitable people.
-
-Goal: make traditional applications unnecessary through direct hiring.
-
-*Sources: Tsenta pricing; Simplify Copilot; LinkedIn Recruiter; Wellfound Recruit Pro. Primary focus, not exhaustive features.*
+*Sources: Tsenta YC profile (Dec 2026), Simplify hiring FAQ, LinkedIn Recruiter and Wellfound Recruit Pro. Tsenta figures are company-reported.*
 
 ## 13. The advantage grows as both sides join
 
@@ -334,13 +322,13 @@ AI applies on their behalf
 
 Better discovery
 
-More relevant profiles to search
+More profiles to search
 
 More employers
 
 Join to hire directly More opportunities
 
-Invitations attract candidates
+Invites attract candidates
 
 Better matching
 
@@ -354,21 +342,21 @@ Reusable profiles and hiring relationships are harder to replicate than applicat
 
 Free candidate registration builds the searchable network.
 
-Free candidate profile Registration and candidate discovery
+Free candidate profile Free registration and employer discovery
 
 Candidate subscription
 
-Monthly access to AI that finds eligible jobs and applies on your behalf.
+Monthly access to AI that finds suitable jobs, applies and tracks replies on your behalf.
 
 Employer subscription
 
-Monthly access to candidate filters, shortlists and invitations.
+Monthly access to candidate search, filters and direct contact.
 
 Recurring employer revenue can grow as applications become unnecessary.
 
 ## 15. Reach candidates and employers together
 
-Start with technical hiring in lean teams.
+Launch both sides together, starting with founder-led technical hiring.
 
 Attract candidates
 
@@ -384,7 +372,7 @@ Founder communities, hiring partners and direct outreach.
 
 First three employer pilots
 
-Measure candidate time saved, shortlist speed and employer renewals.
+Measure time saved, application cost, shortlist speed and employer renewals.
 
 ## 16. Funding to build, scale and sustain Profily
 

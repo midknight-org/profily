@@ -1,25 +1,16 @@
-\begin{pitchslide}{Founders can hire directly without HR}{Contact candidates directly using manual filters or AI filters based on job requirements.}{}
-\txt{48}{178}{306}{20}{Muted}{\bfseries}{Traditional hiring}
-\txt{48}{218}{306}{23}{Ink}{\bfseries}{Post a vacancy}
-\draw[flowarrow] (62,250)--(62,271);
-\txt{48}{280}{306}{23}{Ink}{\bfseries}{Collect and parse resumes}
-\draw[flowarrow] (62,318)--(62,341);
-\txt{48}{350}{306}{23}{Ink}{\bfseries}{Screen applicants}
-\txt{48}{415}{306}{18}{Muted}{\mdseries}{Resume parsing and matching add time and cost. Structured filters bypass that step.}
-\panel{378}{163}{534}{320}{Surface}
-\txt{400}{180}{490}{15}{Gold}{\bfseries}{AI SEARCH: AUTOMATIC FILTERS}
-\txt{400}{210}{490}{20}{Ink}{\mdseries}{“TypeScript engineers open to startups, eligible to work here, available in 30 days.”}
-\draw[Line] (400,273)--(890,273);
-\txt{400}{284}{490}{16}{Muted}{\mdseries}{Required: TypeScript, work eligibility}
-\txt{400}{311}{490}{16}{Muted}{\mdseries}{Preferred: startup interest, 30-day availability}
-\foreach \y/\name/\detail in {362/{Candidate A}/{3 yrs, available now},406/{Candidate B}/{2 yrs, available in 30d}}{
- \fill[Bg,rounded corners=7bp] (400,\y-17) rectangle (890,\y+17);
- \draw[Green,rounded corners=2bp,line width=1.1bp] (414,\y-8) rectangle (430,\y+8);
- \draw[Green,line width=1.5bp,line cap=round,line join=round] (417,\y)--(421,\y+4)--(427,\y-4);
- \node[anchor=west,inner sep=0pt,font=\fontsize{17bp}{21bp}\selectfont\bfseries,text=Ink] at (444,\y) {\name};
- \node[anchor=east,inner sep=0pt,font=\fontsize{16bp}{20bp}\selectfont,text=Muted] at (874,\y) {\detail};
+\begin{pitchslide}{Employers reach suitable candidates directly}{Founders can hire without a dedicated HR team or screening a large applicant pool.}{}
+\txt{48}{172}{414}{21}{Muted}{\bfseries}{Traditional hiring}
+\txt{510}{172}{402}{21}{Green}{\bfseries}{Hiring with Profily}
+\foreach \y/\label in {208/{Publish a vacancy and wait},267/{Collect and parse resumes},326/{Screen applicants for job requirements},385/{Reach out to shortlisted candidates}}{
+ \panel{48}{\y}{414}{42}{Surface}
+ \txt{64}{\y+11}{382}{18}{Muted}{\mdseries}{\label}
 }
-\fill[Green,rounded corners=7bp] (400,438) rectangle (890,469);
-\node[font=\fontsize{17bp}{21bp}\selectfont\bfseries,text=Bg] at (645,453.5) {Contact selected candidates};
+\foreach \y in {250,309,368}{\draw[flowarrow] (255,\y+2)--(255,\y+15);}
+\foreach \y/\label in {208/{Describe the hiring requirements},267/{Filter profiles manually or with AI},326/{Contact selected candidates directly}}{
+ \panel{510}{\y}{402}{42}{Surface}
+ \txt{526}{\y+11}{370}{18}{Ink}{\bfseries}{\label}
+}
+\foreach \y in {250,309}{\draw[flowarrow,Green] (711,\y+2)--(711,\y+15);}
+\txt{510}{394}{402}{16}{Muted}{\mdseries}{Example: TypeScript engineers, eligible to work locally and available in 30 days.}
+\ctxt{480}{458}{864}{19}{Green}{\bfseries}{Skip inbound applications, resume parsing and initial ATS screening.}
 \end{pitchslide}
-

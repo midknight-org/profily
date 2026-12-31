@@ -1,13 +1,14 @@
-\begin{pitchslide}{AI applies for jobs on your behalf}{Profily applies to suitable roles via job portals and other application channels}{}
-\foreach \x/\num/\head/\body in {122/1/Discover/{Discover openings early},300/2/Match/{Check fit and eligibility},478/3/Apply/{Tailor truthful resumes and apply},656/4/Track/{Log submissions and replies},834/5/Notify/{Show interviews and next steps}}{
- \fill[Surface,rounded corners=12bp] (\x-75,238) rectangle (\x+75,376);
- \fill[Gold] (\x,198) circle (18bp);
- \node[font=\bfseries\fontsize{17bp}{19bp}\selectfont,text=Bg] at (\x,198) {\num};
- \ctxt{\x}{257}{134}{21}{Ink}{\bfseries}{\head}
- \ctxt{\x}{296}{130}{17}{Muted}{\mdseries}{\body}
+\begin{pitchslide}{AI applies for jobs on your behalf}{Candidates can focus on interviews while Profily searches and applies continuously.}{}
+\foreach \x/\head/\body in {48/Discover/{Find new openings across regions and job sources.},270/Match/{Check eligibility, skills and preferences.},492/Apply/{Create portal accounts, tailor resumes, fill and submit forms.},714/Track/{Record submissions, monitor replies and surface next steps.}}{
+ \panel{\x}{195}{198}{156}{Surface}
+ \txt{\x+16}{213}{166}{22}{Gold}{\bfseries}{\head}
+ \txt{\x+16}{251}{166}{18}{Ink}{\mdseries}{\body}
 }
-\foreach \x in {197,375,553,731}{\draw[flowarrow] (\x+3,306)--(\x+24,306);}
-\txt{48}{408}{864}{26}{Green}{\bfseries}{Focus on interviews, not applications.}
-\txt{48}{449}{864}{18}{Muted}{\mdseries}{Routine confirmations stay in the history. Spend less time searching and worrying about applications.}
+\foreach \x in {246,468,690}{\draw[flowarrow] (\x+4,273)--(\x+20,273);}
+\fill[Green!8!Surface,rounded corners=12bp] (48,376) rectangle (912,472);
+\txt{67}{390}{402}{18}{Green}{\bfseries}{Where AI applies}
+\txt{67}{420}{402}{17}{Ink}{\mdseries}{Company portals, job aggregators, startup listings and email applications where appropriate.}
+\draw[Line] (490,391)--(490,456);
+\txt{510}{390}{382}{18}{Green}{\bfseries}{A dedicated application inbox}
+\txt{510}{420}{382}{17}{Ink}{\mdseries}{A managed email address handles portal accounts, resumes and recruiter replies.}
 \end{pitchslide}
-

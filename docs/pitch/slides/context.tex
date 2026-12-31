@@ -1,8 +1,9 @@
-\begin{pitchslide}{New requirements improve the platform for everyone}{AI extends the shared candidate form as it encounters new questions during applications}{}
-\node[flowbox,text width=225bp,minimum height=145bp] (a) at (183,281) {\flowtitle{New requirement}\\[8bp]\flowbody{A job asks for information that existing fields cannot provide}};
-\node[flowbox,text width=225bp,minimum height=145bp] (b) at (480,281) {\flowtitlegold{Global fields update}\\[8bp]\flowbody{AI adds a reusable field and updates the form, database and applicable filters}};
-\node[flowbox,text width=225bp,minimum height=145bp] (c) at (777,281) {\flowtitle{Notify all candidates}\\[8bp]\flowbody{Every candidate receives notice of the new field and can add information}};
-\draw[flowarrow] (a.east)--(b.west);
-\draw[flowarrow] (b.east)--(c.west);
-\ctxt{480}{409}{864}{21}{Green}{\bfseries}{Applications continue wherever existing information is sufficient.}
+\begin{pitchslide}{New requirements improve the shared profile}{Application questions reveal missing information and expand the common candidate form.}{}
+\foreach \x/\h/\b/\col in {48/{New question}/{A portal asks for a detail the candidate form cannot yet capture.}/Ink,344/{Update shared fields}/{AI adds a reusable question to the form, database and applicable filters.}/Gold,640/{Notify candidates}/{All candidates can provide the new answer. Employers gain relevant search criteria.}/Ink}{
+ \panel{\x}{209}{272}{160}{Surface}
+ \ctxt{\x+136}{230}{240}{22}{\col}{\bfseries}{\h}
+ \ctxt{\x+136}{270}{230}{17}{Muted}{\mdseries}{\b}
+}
+\foreach \x in {320,616}{\draw[flowarrow] (\x+4,289)--(\x+20,289);}
+\ctxt{480}{415}{864}{21}{Green}{\bfseries}{Applications continue wherever existing information is sufficient.}
 \end{pitchslide}

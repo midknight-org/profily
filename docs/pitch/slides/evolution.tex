@@ -1,14 +1,14 @@
 \begin{pitchslide}{The advantage grows as both sides join}{Hands-free applications and real vacancies bring both sides to the same network.}{Potential advantage depends on adoption and demonstrated matching quality.}
-\node[flowbox,text width=228bp,minimum height=90bp] (a) at (188,247) {\flowtitlegold{More candidates}\\[6bp]\flowbody{AI applies on their behalf}};
-\node[flowbox,text width=228bp,minimum height=90bp] (b) at (772,247) {\flowtitlegold{Better discovery}\\[6bp]\flowbody{More relevant profiles to search}};
-\node[flowbox,text width=228bp,minimum height=90bp] (c) at (772,410) {\flowtitle{More employers}\\[6bp]\flowbody{Join to hire directly}};
-\node[flowbox,text width=228bp,minimum height=90bp] (d) at (188,410) {\flowtitle{More opportunities}\\[6bp]\flowbody{Invitations attract candidates}};
-\draw[flowarrow,Gold] (a.east)--(b.west);
-\draw[flowarrow,Green] (b.south)--(c.north);
-\draw[flowarrow,Green] (c.west)--(d.east);
-\draw[flowarrow,Gold] (d.north)--(a.south);
+\foreach \x/\y/\h/\b/\col in {62/198/{More candidates}/{AI applies on their behalf}/Gold,646/198/{Better discovery}/{More profiles to search}/Gold,646/365/{More employers}/{Join to hire directly}/Ink,62/365/{More opportunities}/{Invites attract candidates}/Ink}{
+ \panel{\x}{\y}{252}{90}{Surface}
+ \ctxt{\x+126}{\y+17}{228}{22}{\col}{\bfseries}{\h}
+ \ctxt{\x+126}{\y+50}{228}{17}{Muted}{\mdseries}{\b}
+}
+\draw[flowarrow,Gold] (318,243)--(642,243);
+\draw[flowarrow,Green] (772,292)--(772,361);
+\draw[flowarrow,Green] (642,410)--(318,410);
+\draw[flowarrow,Gold] (188,361)--(188,292);
 \ctxt{480}{303}{270}{25}{Green}{\bfseries}{Better matching}
 \ctxt{480}{348}{230}{17}{Muted}{\mdseries}{Current profiles and repeat hiring}
-\ctxt{480}{469}{864}{16}{Ink}{\mdseries}{Reusable profiles and hiring relationships are harder to replicate than application automation alone.}
+\ctxt{480}{470}{864}{16}{Ink}{\mdseries}{Reusable profiles and hiring relationships are harder to replicate than application automation alone.}
 \end{pitchslide}
-

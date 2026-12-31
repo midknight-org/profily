@@ -1,16 +1,11 @@
-\begin{pitchslide}{From automated applications to direct hiring}{As AI applies for more candidates, employers may seek a better way to reach suitable people}{}
-\panel{48}{190}{390}{188}{Surface}
-\txt{72}{213}{342}{15}{Muted}{\bfseries}{CANDIDATE OPPORTUNITY}
-\txt{72}{251}{342}{28}{Gold}{\bfseries}{AI applies for candidates}
-\txt{72}{297}{342}{19}{Ink}{\mdseries}{Save time, build reusable profiles and keep applying to suitable jobs.}
-\panel{522}{190}{390}{188}{Surface}
-\txt{546}{213}{342}{15}{Muted}{\bfseries}{EMPLOYER OPPORTUNITY}
-\txt{546}{251}{342}{28}{Green}{\bfseries}{Discover suitable talent}
-\txt{546}{297}{342}{19}{Ink}{\mdseries}{Reach suitable candidates directly using structured profile data and filters.}
-\draw[Gold,line width=1.5bp,rounded corners=5bp] (243,378)--(243,402)--(480,402);
-\draw[Green,line width=1.5bp,rounded corners=5bp] (717,378)--(717,402)--(480,402);
-\draw[flowarrow] (480,402)--(480,416);
-\fill[Gold!10!Surface,rounded corners=12bp] (205,420) rectangle (755,476);
-\ctxt{480}{436}{515}{23}{Ink}{\bfseries}{One candidate network serves both markets}
+\begin{pitchslide}{From automated applications to direct hiring}{Immediate value for candidates builds the network that employers can recruit from.}{}
+\foreach \x/\h/\b/\shade in {48/{Save candidates time}/{AI handles repeated applications so job seekers have peace of mind.}/Gold,344/{Grow the network}/{More candidates create reusable profiles. New questions enrich the available data.}/Gold,640/{Change hiring}/{Employers discover suitable, interested candidates and contact them directly.}/Green}{
+ \panel{\x}{203}{272}{178}{Surface}
+ \txt{\x+18}{220}{236}{23}{\shade}{\bfseries}{\h}
+ \txt{\x+18}{263}{236}{18}{Ink}{\mdseries}{\b}
+}
+\foreach \x in {320,616}{\draw[flowarrow] (\x+4,292)--(\x+20,292);}
+\fill[Green!9!Surface,rounded corners=12bp] (48,411) rectangle (912,474);
+\ctxt{480}{423}{820}{21}{Green}{\bfseries}{Employers can join from the start}
+\ctxt{480}{451}{820}{16}{Ink}{\mdseries}{As adoption grows, direct contact can replace traditional applications.}
 \end{pitchslide}
-
