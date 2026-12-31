@@ -1,16 +1,17 @@
 \begin{pitchslide}{Employers reach suitable candidates directly}{Founders can hire directly without publishing a vacancy or screening incoming applications.}{}
-\txt{48}{172}{414}{21}{Muted}{\bfseries}{Traditional hiring}
+\txt{48}{172}{402}{21}{Muted}{\bfseries}{Traditional hiring}
 \txt{510}{172}{402}{21}{Green}{\bfseries}{Hiring with Profily}
 \foreach \y/\label in {208/{Publish a vacancy and wait},267/{Collect and parse resumes},326/{Screen applicants for job requirements},385/{Reach out to shortlisted candidates}}{
- \panel{48}{\y}{414}{42}{Surface}
- \txt{64}{\y+11}{382}{18}{Muted}{\mdseries}{\label}
+ \panel{48}{\y}{402}{42}{Surface}
+ \node[anchor=west,inner sep=0pt,text=Muted,font=\fontsize{18bp}{22bp}\selectfont] at (64,{\y+21}) {\label};
 }
-\foreach \y in {250,309,368}{\draw[flowarrow] (255,\y+2)--(255,\y+15);}
+\foreach \y in {250,309,368}{\draw[flowarrow] (249,\y+2)--(249,\y+15);}
 \foreach \y/\label in {208/{Describe the hiring requirements},267/{Filter profiles manually or with AI},326/{Contact selected candidates directly}}{
  \panel{510}{\y}{402}{42}{Surface}
- \txt{526}{\y+11}{370}{18}{Ink}{\bfseries}{\label}
+ \node[anchor=west,inner sep=0pt,text=Ink,font=\fontsize{18bp}{22bp}\selectfont\bfseries] at (526,{\y+21}) {\label};
 }
 \foreach \y in {250,309}{\draw[flowarrow,Green] (711,\y+2)--(711,\y+15);}
-\txt{510}{394}{402}{16}{Muted}{\mdseries}{AI turns requirements into filters: TypeScript, work eligibility and availability within 30 days.}
+\txt{526}{385}{370}{14}{Green}{\bfseries}{Example AI-generated filters}
+\txt{526}{405}{370}{15}{Muted}{\mdseries}{TypeScript, work eligibility, available within 30 days.}
 \ctxt{480}{458}{864}{19}{Green}{\bfseries}{Skip inbound applications, resume parsing and initial ATS screening.}
 \end{pitchslide}
